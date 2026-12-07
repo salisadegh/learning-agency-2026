@@ -1,0 +1,882 @@
+{
+ "manuscript": [
+  {
+   "style": null,
+   "text": "**More enthusiasm, less wariness: Replicable profiles of university students’ engagement with ChatGPT across two global surveys**"
+  },
+  {
+   "style": null,
+   "text": ""
+  },
+  {
+   "style": "Heading1",
+   "text": "Abstract"
+  },
+  {
+   "style": null,
+   "text": "Research on students’ use of generative artificial intelligence (AI) has mostly examined single dimensions such as adoption or trust, yet whether reliance on these tools is appropriate depends on how trust combines with awareness of their limitations. We applied latent profile analysis to seven pre-registered indicators (use intensity, perceived capability, trust and satisfaction, awareness that ChatGPT can give inaccurate information, ethical-regulatory awareness, positive and negative emotion) in two global surveys of university ChatGPT users (2023–2024, n = 12,320; 2024–2025, n = 15,595; 123 countries). Profiles derived in the first survey were tested in the second. Three profiles met every replication criterion (adjusted Rand index = .91; equal means, variances and proportions across surveys): Enthusiastic users (23%), with the highest use, trust and positive emotion; Moderate users (63%); and Sceptical users (15%), with low use and trust and the most concern about limitations and ethics. Only 31% of Enthusiastic users agreed that ChatGPT might mislead with inaccurate information, against 42% of Moderate and 64% of Sceptical users. A smaller group combining heavy use with high awareness appeared only in finer solutions that did not meet all criteria. Enthusiastic users reported much larger learning benefits; their higher self-rated study success shrank by two-thirds after adjustment for general agreement with unrelated statements. Sceptical users were more common in higher-income countries. The registered specification, with profile-specific variances, met its own selection criteria at no number of profiles. For most heavy users, enthusiasm was not matched by wariness."
+  },
+  {
+   "style": null,
+   "text": ""
+  },
+  {
+   "style": null,
+   "text": "**Keywords:** generative AI; ChatGPT; higher education; latent profile analysis; AI literacy; trust; replication"
+  },
+  {
+   "style": "Heading1",
+   "text": "1. Introduction"
+  },
+  {
+   "style": null,
+   "text": "Within two years of its public release, ChatGPT became an ordinary part of studying for a large share of university students worldwide (Ravšelj, Keržič, et al., 2025; Strzelecki, 2024). Research has followed two main lines. Acceptance studies explain how often students use the tool from perceived usefulness, ease of use and social influence (Strzelecki, 2024). Integrity studies treat it mainly as a risk to authentic assessment (Cotton et al., 2024). Both lines have produced useful regularities, but they share an assumption: that students’ responses to generative AI can be described along single dimensions, with more use, more trust or more concern as the variables of interest."
+  },
+  {
+   "style": null,
+   "text": "That assumption sits uneasily with what is known about reliance on automated systems. Whether reliance is appropriate depends on how trust relates to awareness of the system’s limitations, not on trust alone (Lee & See, 2004; Parasuraman & Riley, 1997). Two students who use ChatGPT equally often and trust it equally may differ in how alert they are to its errors. Recent evidence makes the distinction practical. Unrestricted access to a generative assistant improved students’ practice performance but harmed their later unassisted performance (Bastani et al., 2025); students who searched with a large language model reported less mental effort but reasoned less deeply than students who used a conventional search engine (Stadler et al., 2024); university students who revised essays with ChatGPT improved their scores without corresponding gains in knowledge and showed signs of metacognitive laziness (Fan et al., 2025); and among knowledge workers, greater confidence in generative AI went with less self-reported critical thinking (Lee et al., 2025). Such risks are concentrated where high engagement and trust coincide with low vigilance, a combination that analyses of use or trust taken one at a time cannot isolate."
+  },
+  {
+   "style": null,
+   "text": "Person-centred methods such as latent profile analysis (LPA) are designed to find such combinations (Bergman & Magnusson, 1997; Hickendorff et al., 2018). They have a known weakness, however. In large samples, information criteria tend to keep improving as profiles are added, estimation can stop at local or degenerate solutions, and profiles found in one sample are rarely checked in another (Bauer & Curran, 2003; Hipp & Bauer, 2006; Spurk et al., 2020). A typology that has not been reproduced describes one dataset, not students."
+  },
+  {
+   "style": null,
+   "text": "The present study addresses both issues with two openly available global surveys of university students conducted a year apart, in 2023–2024 and 2024–2025 (Aristovnik et al., 2025; Ravšelj, Aristovnik, et al., 2025). We estimated profiles of ChatGPT users on seven pre-registered indicators: use intensity, perceived capability, trust and satisfaction, limitation awareness, ethical-regulatory awareness, and positive and negative emotional response. We derived the profiles in the first survey and tested whether they replicated in the second, using the multi-group similarity framework of Morin et al. (2016). We then compared the replicated profiles on perceived study outcomes and skills development, which were held out of the profile model, and on items about study success and motivation, using bias-adjusted three-step estimators (Bakk & Vermunt, 2016; Vermunt, 2010). Students came from 123 countries, so the analyses of profile membership used country-clustered inference."
+  },
+  {
+   "style": null,
+   "text": "The study makes three contributions. First, it tests whether students who engage heavily with ChatGPT form one group or divide by their awareness of the tool’s limitations and of the ethical and regulatory questions around it, and whether the answer holds across two survey years. Second, it relates the profiles to study outcomes without the circularity that arises when outcome measures also define the profiles, and checks the comparison for response style. Third, it documents two estimation problems that affect person-centred analyses of survey data in research on AI in education — premature termination of the estimation algorithm and solutions that collapse onto clusters of identical responses — and reports how a pre-registered analysis was affected by them."
+  },
+  {
+   "style": "Heading1",
+   "text": "2. Background"
+  },
+  {
+   "style": "Heading2",
+   "text": "2.1 Trust, limitation awareness and appropriate reliance"
+  },
+  {
+   "style": null,
+   "text": "Research on human–automation interaction distinguishes the level of trust from its calibration (Lee & See, 2004). Trust is calibrated when it matches the system’s actual reliability; over-trust leads to misuse and complacency, under-trust to disuse (Parasuraman & Riley, 1997). People often weight algorithmic advice heavily (Glikson & Woolley, 2020; Logg et al., 2019), and the fluent prose of large language models makes their errors harder to detect (Kasneci et al., 2023). In AI-assisted decision tasks, interventions that make users evaluate the output before accepting it reduce over-reliance (Buçinca et al., 2021). Reviews of students’ use of AI dialogue systems point to over-reliance as a risk to critical thinking and independent problem solving (Zhai et al., 2024), and students’ trust in generative AI varies with their experience of its errors (Amoozadeh et al., 2024)."
+  },
+  {
+   "style": null,
+   "text": "A survey cannot observe calibration directly, because it does not measure the system’s accuracy on each student’s tasks. It can, however, measure the two ingredients whose combination the calibration argument is about: how much students trust and value the tool, and how aware they are that it can be wrong. High trust combined with low limitation awareness is the configuration in which over-reliance is most plausible; high trust combined with high awareness is the configuration in which it is least plausible. Whether these configurations exist as distinct groups of students, and how large they are, are questions for a person-centred analysis."
+  },
+  {
+   "style": "Heading2",
+   "text": "2.2 Ethical-regulatory awareness and AI literacy"
+  },
+  {
+   "style": null,
+   "text": "Frameworks of AI literacy include, beyond technical understanding, the ability to evaluate AI outputs critically and an awareness of ethical issues and responsible use (Long & Magerko, 2020; Miao & Holmes, 2023; Ng et al., 2021). Students’ concerns about academic integrity, privacy and dependence, their endorsement of institutional and governmental regulation, and their commitment to norms such as disclosing use form an ethical-regulatory component of that literacy (Chan & Hu, 2023; Cotton et al., 2024). In acceptance research such concerns are usually treated as barriers to adoption. If they are, ethical-regulatory awareness should be found mainly among students who use the tool little. If they are part of a critical stance that can accompany heavy use, some heavy users should also be highly aware."
+  },
+  {
+   "style": "Heading2",
+   "text": "2.3 Emotional responses to generative AI"
+  },
+  {
+   "style": null,
+   "text": "Emotions shape how learners allocate effort and regulate their learning (Pekrun, 2006). Students report curiosity and enthusiasm alongside anxiety and frustration about generative AI, often at the same time (Chan & Hu, 2023; Tlili et al., 2023). Positive affect may encourage exploration but also complacency; negative affect may reflect productive vigilance or disabling uncertainty. Because the meaning of an emotional response depends on what accompanies it, we treat emotion as part of a configuration rather than as an outcome of use."
+  },
+  {
+   "style": "Heading2",
+   "text": "2.4 Person-centred studies and the replication problem"
+  },
+  {
+   "style": null,
+   "text": "A growing number of studies have applied latent profile, latent class or cluster analysis to students’ engagement with generative AI. Stojanov et al. (2024) distinguished five profiles of self-reported reliance on ChatGPT across learning tasks among 490 university students, ranging from low reliers to assignment delegators. Song et al. (2026) found four profiles of attitudes towards AI among first-year students, including a small group combining high perceived benefit with high vigilance; Liu et al. (2026) described profiles of dependence on generative AI among graduate students; and other studies have segmented students, in one case together with educators, into adoption personas or usage classes (Aljabri et al., 2026; Ishmuradova et al., 2025; Saihi & Ahmed, 2026). These studies consistently separate an engaged group from a disengaged group, with one or more ambivalent groups between them. All rest on a single sample of a few hundred to about a thousand respondents, mostly from one country, and none tests whether the profiles reproduce in an independent sample."
+  },
+  {
+   "style": null,
+   "text": "Replication matters because the number and shape of profiles are sensitive to estimation choices. With large samples, information criteria such as the Bayesian information criterion (BIC) often decline with every additional profile, because profiles absorb departures from within-profile normality and from local independence as well as genuine heterogeneity (Bauer & Curran, 2003; Nylund-Gibson & Choi, 2018). The likelihood of mixture models has local maxima, so solutions must be estimated from many random starts and the best solution must be reproduced (Hipp & Bauer, 2006; McLachlan & Peel, 2000). When profile-specific variances are estimated, the likelihood is unbounded: a profile can collapse onto a set of identical responses and produce an arbitrarily high likelihood (Hathaway, 1985; McLachlan & Peel, 2000). Survey composites built from rating-scale items are prone to this, because some respondents give the same answer to every item of a scale (Baumgartner & Steenkamp, 2001; Krosnick, 1991). The strongest available check is to derive profiles in one sample and test them in another (Morin et al., 2016; Spurk et al., 2020)."
+  },
+  {
+   "style": "Heading2",
+   "text": "2.5 The present study"
+  },
+  {
+   "style": null,
+   "text": "We addressed four research questions. RQ1: Which profiles of use, perceived capability, trust, limitation awareness, ethical-regulatory awareness and emotional response can be distinguished among student users of ChatGPT? RQ2: Do the profiles derived in the 2023–2024 survey replicate in the 2024–2025 survey? RQ3: How do the profiles differ in perceived study outcomes, perceived skills development, and self-reported study success, motivation and employment confidence, none of which enters the profile model? RQ4: Which student characteristics and national contexts are associated with profile membership?"
+  },
+  {
+   "style": null,
+   "text": "The pre-registration specified five hypotheses. Students would cluster into multiple distinct profiles rather than dividing along a use versus non-use dichotomy (H1). Profiles characterised by calibrated trust, ethical-regulatory awareness and predominantly positive emotion (labelled “Reflective” in the registration) would report more favourable perceived outcomes and skills than profiles defined by uncritical trust or anxiety-dominated emotion (H2). Profiles combining high trust with low ethical-regulatory awareness and low limitation awareness would display patterns consistent with over-reliance (H3). Profile prevalence might shift between waves in either direction, the directional version being exploratory (H4). The profile structure would be broadly recoverable across waves and across major regions (H5)."
+  },
+  {
+   "style": "Heading1",
+   "text": "3. Method"
+  },
+  {
+   "style": "Heading2",
+   "text": "3.1 Data and participants"
+  },
+  {
+   "style": null,
+   "text": "We analysed two openly available datasets from the Global ChatGPT Student Survey (Aristovnik et al., 2025; Ravšelj, Aristovnik, et al., 2025; Ravšelj, Keržič, et al., 2025). The first survey was administered between October 2023 and February 2024 (23,218 responses, 109 countries and territories) and the second between October 2024 and February 2025 (22,963 responses, 120 countries and territories). Both used the same questionnaire, distributed in seven languages through university channels to students aged 18 or older who gave informed consent; sampling was non-probabilistic. Item content was identical across surveys except for the item identifying ChatGPT users, which was a yes/no question in the first survey and a multi-select list of generative AI tools in the second. The original survey team obtained ethical approval and consent; the present secondary analysis of anonymised open data involved no contact with participants."
+  },
+  {
+   "style": null,
+   "text": "After excluding records with implausible age (under 18 or over 99 years), 45,569 respondents remained, of whom 35,477 had used ChatGPT; among respondents who answered the usage question, the share of users rose from 72% in the first survey to 91% in the second. Items on trust, emotion and outcomes were presented to users only. As pre-registered, users with more than 30% missing responses on the construct items were excluded (n = 6,333), and the profile models used the 27,915 users with complete data on all seven indicators (first survey, hereafter Wave 1, n = 12,320; second survey, Wave 2, n = 15,595). They studied in 123 identified countries (93 in Wave 1, 105 in Wave 2); 173 respondents gave no identifiable country. Mean age was 23.0 years (SD = 6.1) overall and almost identical in the two waves (Hedges’ g = 0.02); 54% of Wave 1 and 60% of Wave 2 respondents were women, and most were Bachelor students (Table 1). The regional composition differed between waves (Cramér’s V = .138), mainly because the share of respondents from Latin America and the Caribbean fell and the shares from the Middle East and North Africa and from Asia rose."
+  },
+  {
+   "style": "Heading2",
+   "text": "3.2 Measures"
+  },
+  {
+   "style": null,
+   "text": "All items used five-point response scales. Composite scores were item means (at least half of the items present), standardised within wave to absorb translation and scale-use differences between waves. Internal consistency (Cronbach’s α) is reported for Wave 1/Wave 2; Supplementary Table S2 lists all items and also reports McDonald’s ω."
+  },
+  {
+   "style": null,
+   "text": "*Profile indicators.* Use intensity combined the overall extent of ChatGPT use with the frequency of use for 12 academic and personal tasks (α = .88/.88). Perceived capability captured agreement that ChatGPT can understand and respond in human language, provide and summarise information, and facilitate learning (α = .85/.86). Trust and satisfaction captured agreement that ChatGPT is more useful than web search engines and gives clearer information than professors, and satisfaction with the assistance, quality and accuracy it provides (α = .81/.80). Limitation awareness was the single item “ChatGPT might mislead with inaccurate information.” Ethical-regulatory awareness combined endorsement of international, governmental, university and employer regulation; concern that ChatGPT might encourage unethical behaviour, cheating and plagiarism, threaten study ethics, invade privacy, replace formal education or hinder learning by doing the work; and agreement that students should consult professors, disclose use, report unethical use and protect personal information (15 items; α = .87/.87). Positive and negative emotion captured how often students feel seven positive emotions (e.g., hopeful, curious; α = .86/.86) and seven negative emotions (e.g., anxious, frustrated; α = .83/.84) while using ChatGPT."
+  },
+  {
+   "style": null,
+   "text": "*Held-out outcomes.* Two composites were pre-registered as distal outcomes and never entered the profile model: perceived study outcomes (19 items, e.g., “ChatGPT can improve my grades”; α = .95/.95) and perceived skills development (19 items, e.g., “ChatGPT can improve my critical thinking skills”; α = .94/.94). Three single items from the questionnaire’s general study section, which does not mention ChatGPT, served as further outcomes: “I am successful in my studies,” “I am motivated to study” and confidence about finding a job after graduation."
+  },
+  {
+   "style": null,
+   "text": "*Agreement index.* As a check on response style, we averaged agreement with twelve statements from the same section that do not concern ChatGPT (e.g., about financial aid, taxes paid by young workers, class attendance, social networks and employability; α = .78). Respondents who agree with statements regardless of their content display an acquiescent response style (Baumgartner & Steenkamp, 2001). Because these statements also reflect a generally positive view of one’s studies and prospects (the index correlated .51 with study success), the index captures general self-evaluation as well as acquiescence, and adjustments for it are read as bounds rather than as corrected estimates."
+  },
+  {
+   "style": null,
+   "text": "*Covariates.* Gender, age, study level, field of study, mode of study, institution type, full-time status, whether the institution had a policy or code of ethics on ChatGPT use (yes, no, don’t know), wave and world region of the country of study were taken from the questionnaire. Four country-level indicators were matched to the country of study: the Human Development Index for 2022 (United Nations Development Programme, 2024), and log GDP per capita, internet users as a percentage of the population and tertiary gross enrolment, each the most recent value from 2015–2023 (World Bank, 2024)."
+  },
+  {
+   "style": "Heading2",
+   "text": "3.3 Pre-registration and deviations"
+  },
+  {
+   "style": null,
+   "text": "The study was pre-registered on the Open Science Framework (link in the Data availability statement). The first version was registered before any inferential analysis; an amendment, registered before any model was estimated on its specification, defined seven profile indicators and two held-out outcomes. The registration specified Gaussian mixtures with profile-specific variances estimated on the pooled sample, convergence when the log-likelihood change fell below 10^−6^, and joint selection criteria: a reduction in the slope of the BIC and sample-size-adjusted BIC (aBIC), entropy of at least .70, a smallest profile of at least 5%, the best log-likelihood reproduced within 10 units by at least 50 of 200 random starts, and interpretability, with the smallest number of profiles meeting all criteria preferred. The registration documents are not fully consistent with one another; Supplementary Table S1 lists these inconsistencies and every deviation, with reasons (Willroth & Atherton, 2024)."
+  },
+  {
+   "style": null,
+   "text": "The main deviations arose as follows. An earlier implementation of the registered analysis used a convergence tolerance three orders of magnitude more lenient than the registered value (the library default, applied to the mean log-likelihood per case), so its estimates and start-replication counts were invalid. That implementation had failed the start-replication criterion for every model with more than three profiles, and inspection of the data revealed large point masses in the composites (Section 3.4). Because profile-specific variances make the likelihood unbounded in the presence of such point masses, we adopted profile-invariant variances, treated the single limitation-awareness item as categorical, and replaced pooled estimation by a derivation–replication design across the two waves. The decision rule in Section 3.5 was written down after fit statistics for up to five profiles in Wave 1 and up to four profiles in Wave 2 had been seen, but before any replication analysis or inspection of profile shapes; the time-stamped plan is in the repository. The registered specification was then estimated as registered, with correct convergence, as a robustness analysis (Section 4.6). As registered, the outcome comparisons and the country-level analyses are exploratory."
+  },
+  {
+   "style": "Heading2",
+   "text": "3.4 Measurement model and estimation"
+  },
+  {
+   "style": null,
+   "text": "The six composites were modelled as profile-conditionally independent normal variables with profile-specific means and profile-invariant variances; limitation awareness was modelled as a categorical indicator with profile-specific probabilities for its five response options, which for a single ordinal item is equivalent to profile-specific thresholds. Profile-invariant variances keep the likelihood bounded and are the default specification in latent profile software (Masyn, 2013; Spurk et al., 2020). They were preferred over profile-specific variances because 16.6% of respondents gave the same answer to all five trust and satisfaction items, 14.0% to all seven negative-emotion items and 11.8% to all seven positive-emotion items (Supplementary Table S2c), creating point masses onto which profiles with their own variances can collapse."
+  },
+  {
+   "style": null,
+   "text": "Models with one to eight profiles were estimated by the expectation–maximisation algorithm, implemented in Python with NumPy and SciPy (Harris et al., 2020; Virtanen et al., 2020). Each model used 1,000 random starts, each run for 50 iterations, after which the 200 starts with the highest log-likelihood were iterated until the relative change in log-likelihood fell below 10^−8^, a strategy analogous to the two-stage random starts of standard mixture software (details in Supplementary Section S8). Start replication was the number of these 200 final-stage runs that reached a log-likelihood within 10 units of the best. Classification quality was summarised by relative entropy (Celeux & Soromenho, 1996) and the average posterior probability of the assigned profile."
+  },
+  {
+   "style": "Heading2",
+   "text": "3.5 Number of profiles and replication across waves"
+  },
+  {
+   "style": null,
+   "text": "Models were first estimated in Wave 1. A number of profiles k was a candidate if, in Wave 1, (a, b) the BIC and aBIC curves showed a slope reduction at k, defined as a decrease from k to k + 1 profiles of less than half the decrease from k − 1 to k; (c) entropy was at least .70; (d) the smallest profile comprised at least 5% of respondents; and (e) the best log-likelihood was reproduced by at least 50 of the 200 final-stage runs. The Wave 2 data were then analysed in three ways. First, the same models were estimated independently in Wave 2, and each Wave 2 solution was aligned with the Wave 1 solution by the Hungarian algorithm; replication required every Wave 1 profile to have a Wave 2 counterpart with cosine similarity of at least .90 between profile mean vectors, replacing the registered Pearson correlation, which is undefined or unstable for flat profiles (root-mean-square differences, RMSD, are also reported, because cosine similarity is unstable for profiles close to the sample mean). Second, Wave 2 respondents were classified with the Wave 1 parameters and with the Wave 2 parameters, and agreement between the two classifications was required to reach the registered adjusted Rand index (ARI; Hubert & Arabie, 1985; Steinley, 2004) of at least .60. Third, a multi-group model across both waves tested the similarity sequence of Morin et al. (2016): configural similarity (same number of profiles), structural similarity (equal profile means and response probabilities), dispersion similarity (equal variances) and distributional similarity (equal profile proportions). Each step was supported if at least two of BIC, consistent AIC (CAIC) and aBIC were lower than for the preceding model. Criteria (c) to (e) also had to hold in Wave 2. As registered, if several values of k met all criteria, the smallest was preferred; if none did, the plan specified that the value meeting the most criteria would be described as “the best-supported but not fully replicated solution”. As Section 4.2 shows, the selected solution met every replication criterion and failed only the derivation-sample slope criterion."
+  },
+  {
+   "style": "Heading2",
+   "text": "3.6 Profile differences in outcomes and predictors of membership"
+  },
+  {
+   "style": null,
+   "text": "Because distributional similarity was supported (Section 4.2), the final model was estimated on the pooled data. Profile differences in the held-out outcomes were estimated with the bias-adjusted three-step BCH method, which weights each case by the inverse of the classification-error matrix so that misclassification does not attenuate the comparisons (Asparouhov & Muthén, 2014; Bakk & Vermunt, 2016; Bolck et al., 2004). Wald tests and standard errors were clustered by country of study. Effect sizes are η² (between-profile variance as a share of total variance) and standardised mean differences (d) relative to the pooled within-profile standard deviation. Each comparison was repeated within each wave and after removing from each outcome its linear association with the agreement index. Pairwise contrasts were corrected by the Benjamini–Hochberg procedure, one of the two corrections the registration allowed."
+  },
+  {
+   "style": null,
+   "text": "Predictors of profile membership were estimated with the maximum-likelihood three-step method (Vermunt, 2010): a multinomial logistic regression of profile membership on covariates, corrected for classification error, with the Moderate profile as reference and standard errors clustered by country (Cameron & Miller, 2015). As registered, p-values were Holm-corrected across the profile contrasts for each covariate; no correction was applied across covariates, which were entered jointly as one model, so individual coefficients near p = .05 should be read with caution. The four country-level indicators are strongly correlated, so each was entered separately in a model with the individual covariates, and the four models were Holm-corrected as a family. Between-country variation was summarised by intraclass correlations of modal profile membership (not corrected for classification error) from random-intercept logistic models without covariates, among respondents with an identified country, and the association between national context and profile shares was checked at the country level for countries with at least 30 respondents. Use frequency was not used as a predictor because it is part of the use-intensity indicator."
+  },
+  {
+   "style": "Heading2",
+   "text": "3.7 Robustness analyses"
+  },
+  {
+   "style": null,
+   "text": "The registered specification (Gaussian mixtures with profile-specific variances for all seven indicators, registered convergence tolerance, 200 random starts, two to seven profiles, pooled sample) was estimated as registered with scikit-learn (Pedregosa et al., 2011). Further analyses re-estimated the three-profile model with the four ethical-regulatory subscales as separate indicators; with the nine-indicator specification in which the two held-out outcomes are added as indicators (a registered robustness comparison); at missingness thresholds of 20%, 50% and 70%; separately in the five largest world regions and in each wave of the European subsample; in Wave 2 without respondents who had also used other generative AI tools; with profile-specific variances; and with all indicators residualised on the agreement index (Supplementary Table S5). All code is available (Data availability statement)."
+  },
+  {
+   "style": "Heading1",
+   "text": "4. Results"
+  },
+  {
+   "style": "Heading2",
+   "text": "4.1 Indicator associations"
+  },
+  {
+   "style": null,
+   "text": "Use intensity, perceived capability, trust and satisfaction, and positive emotion were moderately intercorrelated (r = .39 to .56; Supplementary Table S2b). Limitation awareness correlated with ethical-regulatory awareness (r = .52) and weakly negatively with trust and satisfaction (r = −.23) and use intensity (r = −.11). Ethical-regulatory awareness was nearly unrelated to use and trust (r = −.08 and −.10)."
+  },
+  {
+   "style": "Heading2",
+   "text": "4.2 Number of profiles and replication"
+  },
+  {
+   "style": null,
+   "text": "Table 2 reports the fit of models with one to eight profiles in each wave. Estimation was stable: the best log-likelihood was reproduced by all 200 final-stage runs for every model in Wave 1 except the seven-profile model (194 runs), and for the two- to five- and eight-profile models in Wave 2 (101 and 112 runs for six and seven profiles). The BIC and aBIC decreased with every added profile in both waves. Only k = 2 met the slope-reduction criterion (the BIC decrease from two to three profiles was 35% of the decrease from one to two in Wave 1 and 36% in Wave 2); for k = 3 to 7, the next added profile reduced the BIC by 55–104% of the preceding reduction in Wave 1 and by 67–98% in Wave 2 (Supplementary Figure S1). The two-profile model had insufficient entropy (.65 and .66). Models with five or more profiles contained a profile smaller than 5% in Wave 1 (3.7% at five profiles, modal assignment). The three- and four-profile models met criteria (c) to (e) in both waves."
+  },
+  {
+   "style": null,
+   "text": "Replication results are shown in Table 3. For three profiles, every Wave 1 profile had a Wave 2 counterpart with cosine similarity of .930 or higher and a root-mean-square difference of at most .064 standard deviations; classification of Wave 2 respondents with Wave 1 and Wave 2 parameters agreed closely (ARI = .91). In the multi-group model, structural, dispersion and distributional similarity were each supported by all three information criteria (ΔBIC = −195, −57 and −19): the profiles had the same means, response probabilities, variances and sizes in both waves. The four-profile model also met every replication criterion (minimum cosine .960, maximum RMSD .13, ARI = .88). The five-profile model failed the cosine criterion for its Moderate profile, and its additional profile comprised 3.7% of Wave 1 but 8.8% of Wave 2 respondents (modal assignment) and differed in level between waves (RMSD = .39)."
+  },
+  {
+   "style": null,
+   "text": "No value of k met all criteria. Under the fallback rule of the plan, k = 2, 3 and 4 each failed two criteria: k = 2 failed the registered entropy threshold in both waves, and k = 3 and 4 failed the quantified slope criterion (a and b). We gave precedence to the registered numerical threshold for entropy over our own quantification of the slope criterion, which left k = 3 and 4, and retained the three-profile model under the registered parsimony rule. This tie-break was a judgement made with knowledge of the results. The four-profile model met the same criteria and is reported as a refinement (Section 4.6); the two-profile model divided users into a higher- and a lower-engagement group (Supplementary Table S4.1)."
+  },
+  {
+   "style": "Heading2",
+   "text": "4.3 The three profiles"
+  },
+  {
+   "style": null,
+   "text": "Figure 1 and Table 4 describe the profiles of the final pooled model, whose best log-likelihood was reproduced by all 200 final-stage runs (entropy = .73; average posterior probabilities .85 to .88). Profile sizes did not differ between waves (modal assignment, χ²(2) = 3.67, p = .16, Cramér’s V = .011)."
+  },
+  {
+   "style": null,
+   "text": "*Enthusiastic* users (22.7%; Wave 1 22.7%, Wave 2 22.6%) had the highest use intensity (z = 0.91), perceived capability (0.98), trust and satisfaction (1.03) and positive emotion (0.88), slightly below-average ethical-regulatory awareness (−0.20) and the lowest limitation awareness. Only 31% agreed that ChatGPT might mislead with inaccurate information, and 47% disagreed (19% strongly; Figure 2)."
+  },
+  {
+   "style": null,
+   "text": "*Moderate* users (62.5%; Wave 1 62.2%, Wave 2 62.8%) were close to the sample mean on every indicator (|z| ≤ 0.11); 42% agreed that ChatGPT might mislead and 22% disagreed."
+  },
+  {
+   "style": null,
+   "text": "*Sceptical* users (14.8%; Wave 1 15.0%, Wave 2 14.6%) used ChatGPT least (z = −0.93) and had the lowest perceived capability (−1.11), trust and satisfaction (−1.26) and positive emotion (−1.14), with the highest ethical-regulatory awareness (0.28); 64% agreed that ChatGPT might mislead."
+  },
+  {
+   "style": null,
+   "text": "Negative emotion barely differentiated the three profiles (z = −0.12 to 0.06). In every solution with five to eight profiles, a further profile combined above-average use, perceived capability and trust with high limitation and ethical-regulatory awareness (4–10% of Wave 1 and 8–13% of Wave 2 respondents; 62–82% agreeing that ChatGPT might mislead; Supplementary Table S4.7). This profile was also high on negative as well as positive emotion and on the agreement index (z = 0.34 to 0.49), so it may partly reflect a general tendency to endorse items, and none of the solutions containing it met all selection criteria. Song et al. (2026) reported a similar small group high in both perceived benefit and vigilance."
+  },
+  {
+   "style": "Heading2",
+   "text": "4.4 Held-out outcomes"
+  },
+  {
+   "style": null,
+   "text": "Perceived study outcomes and skills development differed strongly between profiles (Table 5). Enthusiastic users reported the largest perceived benefits (outcomes z = 1.17; skills 1.05), Moderate users average benefits (−0.09; −0.08) and Sceptical users the smallest (−1.41; −1.24; η² = .61 and .48). The pattern was the same in each wave (Supplementary Table S6a). These composites ask how much ChatGPT can improve one’s learning, so they share evaluative content with perceived capability and trust; the size of the differences is not evidence of actual learning gains."
+  },
+  {
+   "style": null,
+   "text": "Differences on the items that do not mention ChatGPT were small. Enthusiastic users rated their study success higher than Moderate users (d = 0.42; η² across profiles = .029) and their motivation slightly higher (η² = .017); employment confidence hardly differed (η² = .005). Enthusiastic users also agreed more with the twelve statements of the agreement index (d = 0.59 relative to Moderate users; Sceptical and Moderate users did not differ, d = −0.01). After adjustment for the index, the study-success difference between Enthusiastic and Moderate users fell to d = 0.14 (η² = .004), and the differences in motivation (η² = .002) and employment confidence (.000) vanished, whereas the differences in perceived outcomes (.58) and skills (.45) remained large (Supplementary Table S6c). Because the index also reflects a generally positive self-evaluation, the adjustment probably removes some genuine difference, whereas an imperfect proxy may leave some acquiescence in place; the adjusted and unadjusted estimates are therefore best read as likely to bracket the study-success difference."
+  },
+  {
+   "style": "Heading2",
+   "text": "4.5 Who belongs to which profile"
+  },
+  {
+   "style": null,
+   "text": "Table 6 reports the three-step multinomial model (n = 26,939, 122 countries). Clustering mattered: country-clustered standard errors were a median 1.7 times the conventional ones. Relative to Moderate users, Sceptical users were more often women (men: RRR = 0.80 [0.69, 0.93]) or students who did not report a binary gender (2.38 [1.64, 3.47]), older (per SD: 1.18 [1.11, 1.25]), and students of the arts and humanities (1.60 [1.12, 2.28]) or natural and life sciences (1.37 [1.09, 1.73]) rather than applied sciences; they were less common in blended programmes (0.83 [0.74, 0.92]). Enthusiastic users were more often men (1.17 [1.03, 1.33]) and less often students who did not know whether their institution had a policy on ChatGPT (0.79 [0.68, 0.91], relative to students whose institution had none). All of these remained significant after Holm correction; the higher relative risk of Sceptical membership among doctoral students did not (1.35 [1.03, 1.77]). Wave was unrelated to membership of either profile (Sceptical 0.97 [0.83, 1.12]; Enthusiastic 0.93 [0.74, 1.17]), consistent with the distributional similarity between waves."
+  },
+  {
+   "style": null,
+   "text": "Relative to Europe, Sceptical users were less common in Sub-Saharan Africa (0.34 [0.24, 0.49]) and the Middle East and North Africa (0.58 [0.39, 0.86]) and more common in North America and Oceania (1.95 [1.01, 3.77]; only 94 respondents, so this estimate is imprecise), and Enthusiastic users were more common in Sub-Saharan Africa (1.66 [1.21, 2.28]) and less common in North America and Oceania (0.52 [0.30, 0.89]). Between-country variation in membership was modest (intraclass correlations .052 for Moderate, .095 for Enthusiastic and .114 for Sceptical membership). Each between-country standard deviation of the Human Development Index raised the relative risk of Sceptical membership (RRR = 1.50 [1.26, 1.79]), as did log GDP per capita (1.50 [1.29, 1.74]) and internet use (1.46 [1.18, 1.80]); tertiary enrolment did not (1.13 [0.96, 1.34]). The corresponding estimates for Enthusiastic membership were below one, but only that for internet use (0.82 [0.71, 0.96]) remained significant after Holm correction across the four indicators. At the country level (67 countries; Supplementary Table S7), the share of Sceptical users correlated positively with the Human Development Index (Spearman’s ρ = .41) and the share of Enthusiastic users negatively (ρ = −.32)."
+  },
+  {
+   "style": "Heading2",
+   "text": "4.6 Robustness"
+  },
+  {
+   "style": null,
+   "text": "*Registered specification.* With profile-specific variances for all seven indicators (Supplementary Table S3; Supplementary Figure S1), the best log-likelihood was reproduced by at least 50 of 200 starts only for two and three profiles (200 and 199), where entropy was below .70 (.673 and .689). For four to six profiles it was reproduced by 3, 4 and 14 starts, and for seven profiles 98% of the solutions contained at least one profile whose variance on an indicator had collapsed almost to zero (below .02); in the best-fitting of them, four profiles had collapsed onto single values of the limitation item and one small profile onto near-constant scores on both emotion composites. No number of profiles met the registered criteria jointly."
+  },
+  {
+   "style": null,
+   "text": "*Ethical-regulatory subscales.* The registration specified that if the solution with the four ethical-regulatory subscales as separate indicators differed qualitatively from the primary solution, both would be reported and the primary solution not treated as definitive. It did: the mean similarity of the aligned profiles on the six shared indicators fell below the registered .80 (mean cosine .71; registered metric: correlation of profile means), and agreement with the primary classification was low (ARI = .10). With the subscales making up half of the indicators, the three profiles were organised mainly by level of concern (Table 7): a low-concern profile (21%) with low limitation awareness (z = −1.09) and above-average use, perceived capability and trust (z = 0.28 to 0.40); a high-concern profile (24%) with high limitation awareness (0.85) and below-average use and trust; and an average profile (55%). The subscale solution therefore draws its boundaries along the concern dimension rather than the engagement dimension, but it reproduces the inverse pairing of engagement and wariness: the least concerned students were the more engaged and trusting ones."
+  },
+  {
+   "style": null,
+   "text": "*Other analyses* (Supplementary Table S5). In the registered nine-indicator specification, which adds the two outcome composites as indicators, the three profiles kept their shape (cosine .945 or higher; maximum RMSD .14) but the Enthusiastic profile was larger (31%) and the Sceptical profile smaller (10%; ARI = .46). Missingness thresholds of 20%, 50% and 70% changed the sample by at most 30 cases and left the profiles unchanged (ARI .991 to .999). Estimated separately in each wave of the European subsample, where regional composition was stable, the profiles were reproduced (cosine for the Enthusiastic and Sceptical profiles .982 or higher; maximum RMSD .20; ARI .77 and .78), and European prevalence did not change between waves (χ²(2) = 2.29, p = .32). In Wave 2 without users of other generative AI tools (n = 8,997), the Enthusiastic and Sceptical profiles kept their shape (cosine .991 or higher; maximum RMSD .27), but there were fewer Sceptical (8%) and more Enthusiastic (28%) users, and case-level agreement was below the registered threshold (ARI = .55). With profile-specific variances and the categorical limitation item, all final-stage solutions were non-degenerate and the Enthusiastic and Sceptical profiles kept their shape in each wave (cosine .980 or higher), but the Sceptical profile was larger (23% and 22%), entropy fell below .70 (.689 and .693) and agreement with the primary classification was moderate (ARI .61 and .59). With all indicators residualised on the agreement index, the three profiles were recovered (cosine .996 or higher for the Enthusiastic and Sceptical profiles; ARI = .73), and the Enthusiastic profile's limitation awareness was, if anything, lower (z = −0.50)."
+  },
+  {
+   "style": null,
+   "text": "*Regions.* Within each of the five largest regions, the Enthusiastic and Sceptical profiles were recognisable (cosine .879 or higher), but their level and size varied (RMSD up to .41), and case-level agreement fell below the registered threshold of .60 in three of the five regions (ARI .439 to .824)."
+  },
+  {
+   "style": null,
+   "text": "*Four-profile refinement.* The replicated four-profile model kept the Enthusiastic profile and split off from the Moderate and Sceptical profiles a low-affect group (13.4% in Wave 1, 11.5% in Wave 2, modal assignment) that rarely felt either positive or negative emotions while using ChatGPT (positive emotion z = −1.41, negative emotion −0.79 in Wave 1) and used it less than average (−0.63). The remaining Sceptical profile was smaller and more sharply defined (8.3% and 6.9%; 77% and 79% agreed that ChatGPT might mislead; Supplementary Table S4.3). The conclusions about the Enthusiastic profile do not change."
+  },
+  {
+   "style": "Heading1",
+   "text": "5. Discussion"
+  },
+  {
+   "style": "Heading2",
+   "text": "5.1 More enthusiasm, less wariness"
+  },
+  {
+   "style": null,
+   "text": "In two global surveys a year apart, university students who used ChatGPT divided into three replicable profiles: Enthusiastic users (23%), a Moderate majority and a Sceptical minority. The structure and the profile sizes were the same in both years, although adoption rose and the regional composition changed. For most heavily engaged users, enthusiasm was not matched by wariness. The students who used ChatGPT most, valued it most and enjoyed it most were the least likely to think that it could mislead them, and nearly half of them disagreed that it could. Awareness of inaccuracy and ethical-regulatory concern were most prevalent among the students who used the tool least, although, because the Moderate profile is large, most students who recognised the risk were Moderate users (61%). Students who combined heavy use with high awareness, the configuration closest to calibrated trust, formed at most a small group that appeared only in finer solutions. The low awareness of the Enthusiastic profile is not explained by acquiescence: Enthusiastic users agreed more than others with unrelated statements, which would raise rather than lower their agreement that ChatGPT can mislead, and the profile kept its low limitation awareness when all indicators were adjusted for the agreement index."
+  },
+  {
+   "style": null,
+   "text": "The pre-registered hypotheses fared as follows. Students formed multiple profiles (H1). The structure replicated across waves but, by the registered threshold, not across regions, although the Enthusiastic and Sceptical profiles were recognisable in every region (H5 partly supported). H3 was partly supported: the Enthusiastic profile combined high trust with low limitation awareness, but its ethical-regulatory awareness was only slightly below average, and over-reliance itself was not measured. H2 could not be tested as registered, because no profile combining calibrated trust with ethical-regulatory awareness met the selection criteria; the Enthusiastic profile reported the most favourable perceived outcomes. Prevalence did not change between waves (H4)."
+  },
+  {
+   "style": null,
+   "text": "These results connect the person-centred literature with experimental findings on generative AI and learning. Earlier profile studies distinguished engaged from disengaged students (Song et al., 2026; Stojanov et al., 2024); our results show that in large, multinational samples the engaged group is also, on average, the least wary. Experimental studies show that unguarded use can reduce learning while making it feel easier (Bastani et al., 2025; Stadler et al., 2024). The contrast between the large benefits Enthusiastic users perceived and the much smaller difference in their self-rated study success is consistent with that picture, although self-reports cannot establish it."
+  },
+  {
+   "style": "Heading2",
+   "text": "5.2 Implications for AI literacy and teaching"
+  },
+  {
+   "style": null,
+   "text": "AI literacy initiatives often target hesitant students, encouraging them to try generative AI. Our results suggest that a different group needs more attention. Almost a quarter of users combine frequent use and high trust with little recognition that the tool can be wrong, and these students also report the largest benefits, which may make them less receptive to warnings. Restricting use is a blunt instrument here, because the risk lies in how use is combined with trust and awareness rather than in use itself. Course designs that require students to check, correct and acknowledge AI outputs, and tasks in which ChatGPT’s errors become visible, address awareness directly (Buçinca et al., 2021; Miao & Holmes, 2023). The Sceptical minority already holds the evaluative stance that AI literacy aims to build; their scepticism need not be treated as resistance, and such students may be useful partners in classroom discussions of appropriate use. The Moderate majority, which includes most students who recognise the tool’s fallibility, is the natural audience for general guidance."
+  },
+  {
+   "style": null,
+   "text": "The higher prevalence of scepticism in countries with higher human development and income may reflect more public debate about AI risks, more restrictive institutional policies, or differences in who responded to the survey in each country. The design cannot separate these explanations."
+  },
+  {
+   "style": "Heading2",
+   "text": "5.3 Implications for person-centred research on AI in education"
+  },
+  {
+   "style": null,
+   "text": "Two estimation problems affected the registered analysis and are likely to affect other analyses of survey data. First, the default convergence tolerance of a widely used Python implementation of Gaussian mixtures is defined on the average log-likelihood per case; in a sample of 28,000 it lets the algorithm stop while the total log-likelihood is still improving by about 28 units per iteration. In a check with 20 random starts of the six-profile model, runs with the default tolerance stopped after a median of 7 iterations, 137 to 175 log-likelihood units below the solution the same starts reached at strict convergence, which invalidates counts of how often the best solution is reproduced. Second, with profile-specific variances, solutions with many profiles collapsed onto single values of a five-point item and onto respondents who reported never feeling any of the listed emotions, so that the likelihood favoured artefactual solutions; even below that point, the best solution was rarely reproduced. Researchers using such software should set the tolerance explicitly, report how often the best log-likelihood is reproduced among converged runs, check variance estimates for collapse, treat single rating items as categorical, compare variance structures and, where possible, test their profiles in an independent sample."
+  },
+  {
+   "style": "Heading2",
+   "text": "5.4 Limitations"
+  },
+  {
+   "style": null,
+   "text": "Profiles are a categorical summary of variation that may in part be continuous (Lubke & Neale, 2006), and the model assumes that indicators are independent within profiles even though the engagement indicators are correlated; within-profile associations are one reason why information criteria kept improving, and a dimensional or factor-mixture comparison would be a useful extension. The replication shows that the three-profile summary is stable, not that students fall into discrete types. When the ethical-regulatory items were entered as four separate indicators the profiles reorganised around the level of concern, so the boundaries of the typology depend on how much weight each domain receives, even though the inverse pairing of engagement and wariness persisted. The data are cross-sectional self-reports from convenience samples, so profile prevalences do not estimate those of any defined population, and the associations with outcomes and national context are not causal. The two surveys are independent samples rather than a panel, so stability concerns the population structure, not individual students. Limitation awareness was measured by a single item about inaccurate information; it captures awareness of one important limitation, not calibration, which would require comparing trust with the tool’s actual accuracy on students’ tasks. The differences in limitation awareness between the Enthusiastic and Moderate profiles are moderate (31% vs 42% agreement), and the variable-level correlations are weak. The trust indicator combines trust with satisfaction and comparative judgements of usefulness. The held-out outcomes are perceptions of ChatGPT’s benefits rather than measures of learning, the single-item outcomes are self-ratings, and the agreement index is an imperfect, positively keyed proxy for response style. The profile structure was less precise within regions than across waves, and the analysis was restricted to ChatGPT. Finally, the analysis departed from the registered plan in the ways documented; the revised measurement model and the derivation–replication design were chosen after an earlier, incorrectly converged implementation of the registered analysis had failed its criteria and after both waves had been analysed in pooled form, so the replication tests the stability of the structure but is not a blind confirmation."
+  },
+  {
+   "style": "Heading2",
+   "text": "5.5 Conclusion"
+  },
+  {
+   "style": null,
+   "text": "Across two global surveys of university students, the most enthusiastic ChatGPT users were, on average, the least wary of its errors, and this configuration was stable over a year of rising adoption. AI literacy efforts that aim only to bring hesitant students on board miss the group that most needs to learn when not to trust the tool."
+  },
+  {
+   "style": "Heading1",
+   "text": "Data and code availability"
+  },
+  {
+   "style": null,
+   "text": "Both datasets are openly available on Mendeley Data (Aristovnik et al., 2025; Ravšelj, Aristovnik, et al., 2025). The pre-registration is available at https://osf.io/yugr3/?view_only=43c0f74af549413e8e0656c1cecbfb4b (anonymised view-only link for review). The complete analysis code, the time-stamped reanalysis plan and all result files are available at https://anonymous.4open.science/r/learning-agency-2026-C01E (anonymised mirror of the public repository)."
+  },
+  {
+   "style": "Heading1",
+   "text": "References"
+  },
+  {
+   "style": null,
+   "text": "Aljabri, M. M., Alharbi, B. S., & Ali, E. A. (2026). Digital personas of AI use in nursing education: A latent class analysis of learning behaviors and academic engagement. *Frontiers in Medicine, 13*, Article 1859093. https://doi.org/10.3389/fmed.2026.1859093"
+  },
+  {
+   "style": null,
+   "text": "Amoozadeh, M., Daniels, D., Nam, D., Kumar, A., Chen, S., Hilton, M., Srinivasa Ragavan, S., & Alipour, M. A. (2024). Trust in generative AI among students: An exploratory study. In *Proceedings of the 55th ACM Technical Symposium on Computer Science Education V. 1* (pp. 67–73). Association for Computing Machinery. https://doi.org/10.1145/3626252.3630842"
+  },
+  {
+   "style": null,
+   "text": "Aristovnik, A., Ravšelj, D., Keržič, D., Tomaževič, N., Umek, L., Brezovar, N., Kessler, S. H., & Schäfer, M. (2025). *Higher education students' evolving perceptions of ChatGPT: Global survey data from the academic year 2024–2025* (Version 2) [Data set]. Mendeley Data. https://doi.org/10.17632/nv2343nwsb.2"
+  },
+  {
+   "style": null,
+   "text": "Asparouhov, T., & Muthén, B. (2014). Auxiliary variables in mixture modeling: Three-step approaches using Mplus. *Structural Equation Modeling: A Multidisciplinary Journal, 21*(3), 329–341. https://doi.org/10.1080/10705511.2014.915181"
+  },
+  {
+   "style": null,
+   "text": "Bakk, Z., & Vermunt, J. K. (2016). Robustness of stepwise latent class modeling with continuous distal outcomes. *Structural Equation Modeling: A Multidisciplinary Journal, 23*(1), 20–31. https://doi.org/10.1080/10705511.2014.955104"
+  },
+  {
+   "style": null,
+   "text": "Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö., & Mariman, R. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. *Proceedings of the National Academy of Sciences, 122*(26), Article e2422633122. https://doi.org/10.1073/pnas.2422633122"
+  },
+  {
+   "style": null,
+   "text": "Bauer, D. J., & Curran, P. J. (2003). Distributional assumptions of growth mixture models: Implications for overextraction of latent trajectory classes. *Psychological Methods, 8*(3), 338–363. https://doi.org/10.1037/1082-989X.8.3.338"
+  },
+  {
+   "style": null,
+   "text": "Baumgartner, H., & Steenkamp, J.-B. E. M. (2001). Response styles in marketing research: A cross-national investigation. *Journal of Marketing Research, 38*(2), 143–156. https://doi.org/10.1509/jmkr.38.2.143.18840"
+  },
+  {
+   "style": null,
+   "text": "Bergman, L. R., & Magnusson, D. (1997). A person-oriented approach in research on developmental psychopathology. *Development and Psychopathology, 9*(2), 291–319. https://doi.org/10.1017/S095457949700206X"
+  },
+  {
+   "style": null,
+   "text": "Bolck, A., Croon, M., & Hagenaars, J. (2004). Estimating latent structure models with categorical variables: One-step versus three-step estimators. *Political Analysis, 12*(1), 3–27. https://doi.org/10.1093/pan/mph001"
+  },
+  {
+   "style": null,
+   "text": "Buçinca, Z., Malaya, M. B., & Gajos, K. Z. (2021). To trust or to think: Cognitive forcing functions can reduce overreliance on AI in AI-assisted decision-making. *Proceedings of the ACM on Human-Computer Interaction, 5*(CSCW1), Article 188. https://doi.org/10.1145/3449287"
+  },
+  {
+   "style": null,
+   "text": "Cameron, A. C., & Miller, D. L. (2015). A practitioner's guide to cluster-robust inference. *Journal of Human Resources, 50*(2), 317–372. https://doi.org/10.3368/jhr.50.2.317"
+  },
+  {
+   "style": null,
+   "text": "Celeux, G., & Soromenho, G. (1996). An entropy criterion for assessing the number of clusters in a mixture model. *Journal of Classification, 13*(2), 195–212. https://doi.org/10.1007/BF01246098"
+  },
+  {
+   "style": null,
+   "text": "Chan, C. K. Y., & Hu, W. (2023). Students' voices on generative AI: Perceptions, benefits, and challenges in higher education. *International Journal of Educational Technology in Higher Education, 20*, Article 43. https://doi.org/10.1186/s41239-023-00411-8"
+  },
+  {
+   "style": null,
+   "text": "Cotton, D. R. E., Cotton, P. A., & Shipway, J. R. (2024). Chatting and cheating: Ensuring academic integrity in the era of ChatGPT. *Innovations in Education and Teaching International, 61*(2), 228–239. https://doi.org/10.1080/14703297.2023.2190148"
+  },
+  {
+   "style": null,
+   "text": "Fan, Y., Tang, L., Le, H., Shen, K., Tan, S., Zhao, Y., Shen, Y., Li, X., & Gašević, D. (2025). Beware of metacognitive laziness: Effects of generative artificial intelligence on learning motivation, processes, and performance. *British Journal of Educational Technology, 56*(2), 489–530. https://doi.org/10.1111/bjet.13544"
+  },
+  {
+   "style": null,
+   "text": "Glikson, E., & Woolley, A. W. (2020). Human trust in artificial intelligence: Review of empirical research. *Academy of Management Annals, 14*(2), 627–660. https://doi.org/10.5465/annals.2018.0057"
+  },
+  {
+   "style": null,
+   "text": "Harris, C. R., Millman, K. J., van der Walt, S. J., Gommers, R., Virtanen, P., Cournapeau, D., Wieser, E., Taylor, J., Berg, S., Smith, N. J., Kern, R., Picus, M., Hoyer, S., van Kerkwijk, M. H., Brett, M., Haldane, A., Fernández del Río, J., Wiebe, M., Peterson, P., . . . Oliphant, T. E. (2020). Array programming with NumPy. *Nature, 585*(7825), 357–362. https://doi.org/10.1038/s41586-020-2649-2"
+  },
+  {
+   "style": null,
+   "text": "Hathaway, R. J. (1985). A constrained formulation of maximum-likelihood estimation for normal mixture distributions. *The Annals of Statistics, 13*(2), 795–800. https://doi.org/10.1214/aos/1176349557"
+  },
+  {
+   "style": null,
+   "text": "Hickendorff, M., Edelsbrunner, P. A., McMullen, J., Schneider, M., & Trezise, K. (2018). Informative tools for characterizing individual differences in learning: Latent class, latent profile, and latent transition analysis. *Learning and Individual Differences, 66*, 4–15. https://doi.org/10.1016/j.lindif.2017.11.001"
+  },
+  {
+   "style": null,
+   "text": "Hipp, J. R., & Bauer, D. J. (2006). Local solutions in the estimation of growth mixture models. *Psychological Methods, 11*(1), 36–53. https://doi.org/10.1037/1082-989X.11.1.36"
+  },
+  {
+   "style": null,
+   "text": "Hubert, L., & Arabie, P. (1985). Comparing partitions. *Journal of Classification, 2*(1), 193–218. https://doi.org/10.1007/BF01908075"
+  },
+  {
+   "style": null,
+   "text": "Ishmuradova, I. I., Chistyakov, A. A., Brodskaya, T. A., Kosarenko, N. N., Savchenko, N. V., & Shindryaeva, N. N. (2025). Latent profiles of AI learning conditions among university students: Implications for educational intentions. *Contemporary Educational Technology, 17*(2), Article ep565. https://doi.org/10.30935/cedtech/15907"
+  },
+  {
+   "style": null,
+   "text": "Kasneci, E., Sessler, K., Küchemann, S., Bannert, M., Dementieva, D., Fischer, F., Gasser, U., Groh, G., Günnemann, S., Hüllermeier, E., Krusche, S., Kutyniok, G., Michaeli, T., Nerdel, C., Pfeffer, J., Poquet, O., Sailer, M., Schmidt, A., Seidel, T., . . . Kasneci, G. (2023). ChatGPT for good? On opportunities and challenges of large language models for education. *Learning and Individual Differences, 103*, Article 102274. https://doi.org/10.1016/j.lindif.2023.102274"
+  },
+  {
+   "style": null,
+   "text": "Krosnick, J. A. (1991). Response strategies for coping with the cognitive demands of attitude measures in surveys. *Applied Cognitive Psychology, 5*(3), 213–236. https://doi.org/10.1002/acp.2350050305"
+  },
+  {
+   "style": null,
+   "text": "Lee, H.-P., Sarkar, A., Tankelevitch, L., Drosos, I., Rintel, S., Banks, R., & Wilson, N. (2025). The impact of generative AI on critical thinking: Self-reported reductions in cognitive effort and confidence effects from a survey of knowledge workers. In *Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems* (Article 1121, pp. 1–22). Association for Computing Machinery. https://doi.org/10.1145/3706598.3713778"
+  },
+  {
+   "style": null,
+   "text": "Lee, J. D., & See, K. A. (2004). Trust in automation: Designing for appropriate reliance. *Human Factors, 46*(1), 50–80. https://doi.org/10.1518/hfes.46.1.50_30392"
+  },
+  {
+   "style": null,
+   "text": "Liu, X., Zhang, Y., Zhang, Z., Li, R., & Bálint, Á. (2026). Differentiation under pressure: Psychological pathways and latent profiles of GenAI dependence among graduate students. *Frontiers in Psychiatry, 17*, Article 1894754. https://doi.org/10.3389/fpsyt.2026.1894754"
+  },
+  {
+   "style": null,
+   "text": "Logg, J. M., Minson, J. A., & Moore, D. A. (2019). Algorithm appreciation: People prefer algorithmic to human judgment. *Organizational Behavior and Human Decision Processes, 151*, 90–103. https://doi.org/10.1016/j.obhdp.2018.12.005"
+  },
+  {
+   "style": null,
+   "text": "Long, D., & Magerko, B. (2020). What is AI literacy? Competencies and design considerations. In *Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems* (pp. 1–16). Association for Computing Machinery. https://doi.org/10.1145/3313831.3376727"
+  },
+  {
+   "style": null,
+   "text": "Lubke, G. H., & Neale, M. C. (2006). Distinguishing between latent classes and continuous factors: Resolution by maximum likelihood? *Multivariate Behavioral Research, 41*(4), 499–532. https://doi.org/10.1207/s15327906mbr4104_4"
+  },
+  {
+   "style": null,
+   "text": "Masyn, K. E. (2013). Latent class analysis and finite mixture modeling. In T. D. Little (Ed.), *The Oxford handbook of quantitative methods: Vol. 2. Statistical analysis* (pp. 551–611). Oxford University Press. https://doi.org/10.1093/oxfordhb/9780199934898.013.0025"
+  },
+  {
+   "style": null,
+   "text": "McLachlan, G., & Peel, D. (2000). *Finite mixture models*. Wiley. https://doi.org/10.1002/0471721182"
+  },
+  {
+   "style": null,
+   "text": "Miao, F., & Holmes, W. (2023). *Guidance for generative AI in education and research*. UNESCO. https://doi.org/10.54675/EWZM9535"
+  },
+  {
+   "style": null,
+   "text": "Morin, A. J. S., Meyer, J. P., Creusier, J., & Biétry, F. (2016). Multiple-group analysis of similarity in latent profile solutions. *Organizational Research Methods, 19*(2), 231–254. https://doi.org/10.1177/1094428115621148"
+  },
+  {
+   "style": null,
+   "text": "Ng, D. T. K., Leung, J. K. L., Chu, S. K. W., & Qiao, M. S. (2021). Conceptualizing AI literacy: An exploratory review. *Computers and Education: Artificial Intelligence, 2*, Article 100041. https://doi.org/10.1016/j.caeai.2021.100041"
+  },
+  {
+   "style": null,
+   "text": "Nylund-Gibson, K., & Choi, A. Y. (2018). Ten frequently asked questions about latent class analysis. *Translational Issues in Psychological Science, 4*(4), 440–461. https://doi.org/10.1037/tps0000176"
+  },
+  {
+   "style": null,
+   "text": "Parasuraman, R., & Riley, V. (1997). Humans and automation: Use, misuse, disuse, abuse. *Human Factors, 39*(2), 230–253. https://doi.org/10.1518/001872097778543886"
+  },
+  {
+   "style": null,
+   "text": "Pedregosa, F., Varoquaux, G., Gramfort, A., Michel, V., Thirion, B., Grisel, O., Blondel, M., Prettenhofer, P., Weiss, R., Dubourg, V., Vanderplas, J., Passos, A., Cournapeau, D., Brucher, M., Perrot, M., & Duchesnay, E. (2011). Scikit-learn: Machine learning in Python. *Journal of Machine Learning Research, 12*, 2825–2830. https://www.jmlr.org/papers/volume12/pedregosa11a/pedregosa11a.pdf"
+  },
+  {
+   "style": null,
+   "text": "Pekrun, R. (2006). The control-value theory of achievement emotions: Assumptions, corollaries, and implications for educational research and practice. *Educational Psychology Review, 18*(4), 315–341. https://doi.org/10.1007/s10648-006-9029-9"
+  },
+  {
+   "style": null,
+   "text": "Ravšelj, D., Aristovnik, A., Keržič, D., Tomaževič, N., Umek, L., Brezovar, N., A. Iahad, N., Abdulla, A. A., Akopyan, A., Aldana Segura, M. W., AlHumaid, J., Allam, M. F., Alló, M., Andoh, R. P. K., Andronic, O., Arthur, Y. D., Aydın, F., Badran, A., Balbontín-Alvarado, R., . . . Zlatkin-Troitschanskaia, O. (2025). *Higher education students' early perceptions of ChatGPT: Global survey data* (Version 2) [Data set]. Mendeley Data. https://doi.org/10.17632/ymg9nsn6kn.2"
+  },
+  {
+   "style": null,
+   "text": "Ravšelj, D., Keržič, D., Tomaževič, N., Umek, L., Brezovar, N., A. Iahad, N., Abdulla, A. A., Akopyan, A., Aldana Segura, M. W., AlHumaid, J., Allam, M. F., Alló, M., Andoh, R. P. K., Andronic, O., Arthur, Y. D., Aydın, F., Badran, A., Balbontín-Alvarado, R., Ben Saad, H., . . . Aristovnik, A. (2025). Higher education students' perceptions of ChatGPT: A global study of early reactions. *PLOS ONE, 20*(2), Article e0315011. https://doi.org/10.1371/journal.pone.0315011"
+  },
+  {
+   "style": null,
+   "text": "Saihi, A., & Ahmed, V. (2026). Uncovering adoption personas for generative AI in higher education: A clustering-based segmentation approach. *International Journal of Educational Technology in Higher Education, 23*, Article 7. https://doi.org/10.1186/s41239-026-00583-z"
+  },
+  {
+   "style": null,
+   "text": "Song, H., Hu, A., & Li, X. (2026). Beyond positive or negative: Latent profiles of university students' AI attitude and their career-development correlates. *Behavioral Sciences, 16*(9), Article 1460. https://doi.org/10.3390/bs16091460"
+  },
+  {
+   "style": null,
+   "text": "Spurk, D., Hirschi, A., Wang, M., Valero, D., & Kauffeld, S. (2020). Latent profile analysis: A review and \"how to\" guide of its application within vocational behavior research. *Journal of Vocational Behavior, 120*, Article 103445. https://doi.org/10.1016/j.jvb.2020.103445"
+  },
+  {
+   "style": null,
+   "text": "Stadler, M., Bannert, M., & Sailer, M. (2024). Cognitive ease at a cost: LLMs reduce mental effort but compromise depth in student scientific inquiry. *Computers in Human Behavior, 160*, Article 108386. https://doi.org/10.1016/j.chb.2024.108386"
+  },
+  {
+   "style": null,
+   "text": "Steinley, D. (2004). Properties of the Hubert-Arabie adjusted Rand index. *Psychological Methods, 9*(3), 386–396. https://doi.org/10.1037/1082-989X.9.3.386"
+  },
+  {
+   "style": null,
+   "text": "Stojanov, A., Liu, Q., & Koh, J. H. L. (2024). University students' self-reported reliance on ChatGPT for learning: A latent profile analysis. *Computers and Education: Artificial Intelligence, 6*, Article 100243. https://doi.org/10.1016/j.caeai.2024.100243"
+  },
+  {
+   "style": null,
+   "text": "Strzelecki, A. (2024). To use or not to use ChatGPT in higher education? A study of students' acceptance and use of technology. *Interactive Learning Environments, 32*(9), 5142–5155. https://doi.org/10.1080/10494820.2023.2209881"
+  },
+  {
+   "style": null,
+   "text": "Tlili, A., Shehata, B., Adarkwah, M. A., Bozkurt, A., Hickey, D. T., Huang, R., & Agyemang, B. (2023). What if the devil is my guardian angel: ChatGPT as a case study of using chatbots in education. *Smart Learning Environments, 10*, Article 15. https://doi.org/10.1186/s40561-023-00237-x"
+  },
+  {
+   "style": null,
+   "text": "United Nations Development Programme. (2024). *Human development report 2023/2024: Breaking the gridlock: Reimagining cooperation in a polarized world*. United Nations Development Programme. https://hdr.undp.org/content/human-development-report-2023-24"
+  },
+  {
+   "style": null,
+   "text": "Vermunt, J. K. (2010). Latent class modeling with covariates: Two improved three-step approaches. *Political Analysis, 18*(4), 450–469. https://doi.org/10.1093/pan/mpq025"
+  },
+  {
+   "style": null,
+   "text": "Virtanen, P., Gommers, R., Oliphant, T. E., Haberland, M., Reddy, T., Cournapeau, D., Burovski, E., Peterson, P., Weckesser, W., Bright, J., van der Walt, S. J., Brett, M., Wilson, J., Millman, K. J., Mayorov, N., Nelson, A. R. J., Jones, E., Kern, R., Larson, E., . . . SciPy 1.0 Contributors. (2020). SciPy 1.0: Fundamental algorithms for scientific computing in Python. *Nature Methods, 17*(3), 261–272. https://doi.org/10.1038/s41592-019-0686-2"
+  },
+  {
+   "style": null,
+   "text": "Willroth, E. C., & Atherton, O. E. (2024). Best laid plans: A guide to reporting preregistration deviations. *Advances in Methods and Practices in Psychological Science, 7*(1). https://doi.org/10.1177/25152459231213802"
+  },
+  {
+   "style": null,
+   "text": "World Bank. (2024). *World development indicators* [Data set]. https://databank.worldbank.org/source/world-development-indicators"
+  },
+  {
+   "style": null,
+   "text": "Zhai, C., Wibowo, S., & Li, L. D. (2024). The effects of over-reliance on AI dialogue systems on students' cognitive abilities: A systematic review. *Smart Learning Environments, 11*, Article 28. https://doi.org/10.1186/s40561-024-00316-7"
+  },
+  {
+   "style": null,
+   "text": "\n"
+  },
+  {
+   "style": "Heading1",
+   "text": "Tables"
+  },
+  {
+   "style": null,
+   "text": "**Table 1**\n*Characteristics of the analytic sample (ChatGPT users with complete indicator data)*"
+  },
+  {
+   "style": null,
+   "text": "*Note.* Percentages are of respondents with valid data on the variable. Cramér’s V for the difference between waves."
+  },
+  {
+   "style": null,
+   "text": "**Table 2**\n*Fit of latent profile models with one to eight profiles, by wave*"
+  },
+  {
+   "style": null,
+   "text": "*Note.* LL = log-likelihood; BIC = Bayesian information criterion; aBIC = sample-size-adjusted BIC; CAIC = consistent Akaike information criterion. Smallest profile based on modal assignment. Start replication = number of the 200 final-stage runs (from 1,000 random starts) reaching a log-likelihood within 10 units of the best. Six composites with profile-invariant variances; limitation awareness categorical."
+  },
+  {
+   "style": null,
+   "text": "**Table 3**\n*Replication of the Wave 1 solutions in Wave 2*"
+  },
+  {
+   "style": null,
+   "text": "*Note.* Cosine and RMSD compare each Wave 1 profile with its aligned counterpart in the independently estimated Wave 2 solution (minimum cosine, maximum root-mean-square difference in z units). ARI = adjusted Rand index between the classification of Wave 2 respondents with Wave 1 parameters and with Wave 2 parameters. ΔBIC = change in BIC from the preceding, less constrained multi-group model; ✓ = supported by at least two of BIC, CAIC and aBIC. For k = 3, BIC/CAIC/aBIC were 533,476/533,552/533,234 (configural), 533,280/533,326/533,134 (structural), 533,224/533,264/533,097 (dispersion) and 533,205/533,243/533,084 (distributional). Cosine similarity is unstable for profiles near the sample mean; the low minimum cosine at k = 5 concerns the Moderate profile (RMSD = .073), whereas the additional profile at k = 5 differed in level (RMSD = .395)."
+  },
+  {
+   "style": null,
+   "text": "**Table 4**\n*The three profiles (final model, pooled waves)*"
+  },
+  {
+   "style": null,
+   "text": "*Note.* n = 27,915. Sizes are means of posterior probabilities. z-scores are standardised within wave. Response percentages are the estimated profile-specific response probabilities."
+  },
+  {
+   "style": null,
+   "text": "**Table 5**\n*Held-out outcomes by profile: BCH-adjusted means (pooled waves)*"
+  },
+  {
+   "style": null,
+   "text": "*Note.* Means with country-clustered standard errors in parentheses. All Wald tests p < .001 except employment confidence (p = .003). η² adjusted = after removing each outcome’s linear association with the agreement index (within wave). Study success, motivation and employment confidence are single items from the general study section of the questionnaire, which does not refer to ChatGPT. Results by wave are in Supplementary Table S6."
+  },
+  {
+   "style": null,
+   "text": "**Table 6**\n*Predictors of profile membership: ML three-step multinomial logistic regression (reference: Moderate)*"
+  },
+  {
+   "style": null,
+   "text": "*Note.* n = 26,939 respondents in 122 countries; standard errors clustered by country of study; estimates corrected for classification error (Vermunt, 2010). RRR = relative risk ratio. * p < .05 after Holm correction across the two profile contrasts (individual covariates) or across the four country-level models (country-level indicators), as registered. Intraclass correlations of modal membership among respondents with an identified country; that of Moderate membership was .052."
+  },
+  {
+   "style": null,
+   "text": "**Table 7**\n*Three-profile solution with the four ethical-regulatory subscales as separate indicators (registered robustness analysis)*"
+  },
+  {
+   "style": null,
+   "text": "*Note.* n = 27,880; entropy = .766; adjusted Rand index with the primary classification = .10. Profile means are z-scores. Profiles are named by their level of concern. The registration required both solutions to be reported if they differed qualitatively."
+  },
+  {
+   "style": "Heading1",
+   "text": "Figure captions"
+  },
+  {
+   "style": null,
+   "text": "**Figure 1.** Profile means on the seven indicators in the final three-profile model (pooled waves, solid lines) and in the models estimated separately in Wave 1 (dotted) and Wave 2 (dashed). Limitation awareness is shown as the expected z-score implied by the profile-specific response probabilities. Percentages are estimated profile sizes."
+  },
+  {
+   "style": null,
+   "text": "**Figure 2.** Responses to “ChatGPT might mislead with inaccurate information” by profile (estimated profile-specific response probabilities, pooled waves). Segments are centred on the neutral option; numbers are percentages of profile members (labels below 6% omitted)."
+  }
+ ],
+ "supplement": [
+  {
+   "style": null,
+   "text": "**Supplementary materials**"
+  },
+  {
+   "style": null,
+   "text": "More enthusiasm, less wariness: Replicable profiles of university students’ engagement with ChatGPT across two global surveys"
+  },
+  {
+   "style": null,
+   "text": ""
+  },
+  {
+   "style": null,
+   "text": "Contents: S1 Deviations from the pre-registration. S2 Items, internal consistency, correlations and point masses. S3 The registered specification. S4 Wave-specific solutions with two to seven profiles, and the high-engagement, high-awareness profile. S5 Robustness analyses. S6 Held-out outcomes by wave and pairwise contrasts. S7 Country-level analyses. S8 Estimation details. Figure S1."
+  },
+  {
+   "style": "Heading1",
+   "text": "S1. Deviations from the pre-registration"
+  },
+  {
+   "style": null,
+   "text": "The registration consists of version 1 and an amendment (version 2), with the analysis plan entered in the OSF form. The documents are not fully consistent: version 2 designates a seven-indicator model as primary (its Section 5.3) but also states that version 1 \"remains the primary planned analysis\"; the OSF analysis-plan form still describes a nine-indicator model and lists Q33 and Q39 as distal outcomes; and the form gives the convergence criterion as \"1e-6 (scikit-learn default tol)\", although the library default is 1e-3. We follow the seven-indicator specification of version 2 and report the nine-indicator model as the registered robustness comparison. A time-stamped reanalysis plan (ANALYSIS_PLAN_REANALYSIS.md in the repository) was written after fit statistics for up to five profiles in Wave 1 and up to four profiles in Wave 2 had been seen, but before any replication analysis or inspection of profile shapes. Deviations are listed following Willroth and Atherton (2024)."
+  },
+  {
+   "style": null,
+   "text": "**Table S1**\n*Deviations from the pre-registered analysis plan*"
+  },
+  {
+   "style": "Heading1",
+   "text": "S2. Items, internal consistency, correlations and point masses"
+  },
+  {
+   "style": null,
+   "text": "**Table S2**\n*Items and internal consistency (Wave 1 / Wave 2)*"
+  },
+  {
+   "style": null,
+   "text": "*Note.* ω from a one-factor model of the standardised items. Agreement index: mean inter-item r = .24 (range .02–.71); correlation with study success .51, motivation .52, employment confidence .32."
+  },
+  {
+   "style": null,
+   "text": "**Table S2b**\n*Pearson correlations between indicators and held-out composites (pooled, within-wave z-scores)*"
+  },
+  {
+   "style": null,
+   "text": "*Note.* n = 27,915."
+  },
+  {
+   "style": null,
+   "text": "**Table S2c**\n*Point masses in the composite indicators*"
+  },
+  {
+   "style": null,
+   "text": "*Note.* Point masses of this size allow profiles with their own variances to collapse onto a single score (manuscript Section 3.4)."
+  },
+  {
+   "style": "Heading1",
+   "text": "S3. The registered specification"
+  },
+  {
+   "style": null,
+   "text": "Gaussian mixtures with profile-specific diagonal variances on the seven z-standardised indicators, scikit-learn GaussianMixture, k-means initialisation, reg_covar = 1e-4, max_iter = 500, convergence tolerance 1e-6 (as registered), 200 random starts per k, pooled sample. A solution was flagged as degenerate if any profile variance was below .02."
+  },
+  {
+   "style": null,
+   "text": "**Table S3**\n*The registered specification estimated as registered (pooled sample, n = 27,915)*"
+  },
+  {
+   "style": null,
+   "text": "*Note.* Registered criteria: entropy ≥ .70, smallest profile ≥ 5%, at least 50 of 200 starts within 10 log-likelihood units of the best. No k meets them jointly. At k = 7, in the best-fitting degenerate solution, four profiles had near-zero variance on the single limitation item and one small profile on both emotion composites."
+  },
+  {
+   "style": "Heading1",
+   "text": "S4. Wave-specific solutions with two to seven profiles"
+  },
+  {
+   "style": null,
+   "text": "Each table shows the solutions estimated independently in Wave 1 and Wave 2 (primary measurement model). Sizes are based on modal assignment. Profiles are ordered by use intensity within wave. \"Agree\" is the estimated percentage agreeing or strongly agreeing that ChatGPT might mislead with inaccurate information; limitation (z) is the expected z-score implied by the response probabilities. Prevalence of the three primary profiles did not differ between waves (χ²(2) = 3.67, p = .16)."
+  },
+  {
+   "style": null,
+   "text": "**Table S4.1**\n*2-profile solutions, by wave*"
+  },
+  {
+   "style": null,
+   "text": "**Table S4.2**\n*3-profile solutions, by wave*"
+  },
+  {
+   "style": null,
+   "text": "**Table S4.3**\n*4-profile solutions, by wave*"
+  },
+  {
+   "style": null,
+   "text": "**Table S4.4**\n*5-profile solutions, by wave*"
+  },
+  {
+   "style": null,
+   "text": "**Table S4.5**\n*6-profile solutions, by wave*"
+  },
+  {
+   "style": null,
+   "text": "**Table S4.6**\n*7-profile solutions, by wave*"
+  },
+  {
+   "style": null,
+   "text": "**Table S4.7**\n*The profile combining high engagement with high awareness, in the solutions with five to eight profiles*"
+  },
+  {
+   "style": null,
+   "text": "*Note.* Identified as the profile with use intensity and limitation awareness both above +0.30. None of the solutions containing it met all selection criteria (each contained a profile below 5% in Wave 1; manuscript Table 2). Its scores are high on every indicator, including both emotion composites."
+  },
+  {
+   "style": "Heading1",
+   "text": "S5. Robustness analyses (three profiles)"
+  },
+  {
+   "style": null,
+   "text": "**Table S5**\n*Robustness of the three-profile solution*"
+  },
+  {
+   "style": null,
+   "text": "*Note.* Each analysis re-estimated the three-profile model (500 initial-stage and 100 final-stage runs) and aligned it with the primary pooled solution. Cosine = minimum over profiles unless stated; cosine is unstable for the Moderate profile, which lies close to the sample mean. ARI with the primary classification of the same respondents; the registered threshold is .60."
+  },
+  {
+   "style": "Heading1",
+   "text": "S6. Held-out outcomes by wave and pairwise contrasts"
+  },
+  {
+   "style": null,
+   "text": "**Table S6a**\n*BCH-adjusted outcome means by wave*"
+  },
+  {
+   "style": null,
+   "text": "**Table S6b**\n*Pairwise profile contrasts on the held-out outcomes (pooled, BCH)*"
+  },
+  {
+   "style": null,
+   "text": "*Note.* Country-clustered standard errors. d relative to the pooled within-profile standard deviation. p (BH) = Benjamini–Hochberg-adjusted across all 18 contrasts."
+  },
+  {
+   "style": null,
+   "text": "**Table S6c**\n*Outcome means after adjustment for the agreement index (pooled, BCH)*"
+  },
+  {
+   "style": null,
+   "text": "*Note.* Each outcome was residualised on the agreement index within wave. The index also reflects general self-evaluation, so the adjustment may remove some genuine difference, while an imperfect proxy may leave some acquiescence in place; adjusted and unadjusted estimates (Table 5) are best read as likely to bracket the true differences."
+  },
+  {
+   "style": "Heading1",
+   "text": "S7. Country-level analyses"
+  },
+  {
+   "style": null,
+   "text": "**Table S7**\n*Spearman correlations between country-level indicators and profile shares (67 countries with ≥ 30 respondents)*"
+  },
+  {
+   "style": null,
+   "text": "*Note.* Shares are mean posterior probabilities within country. Range of shares across countries (min/median/max, %): Enthusiastic 7/20/84; Moderate 15/63/89; Sceptical 1/15/38."
+  },
+  {
+   "style": "Heading1",
+   "text": "S8. Estimation details"
+  },
+  {
+   "style": null,
+   "text": "Model. For respondent i and profile k, the six composites x~i~ are independent normal variables given k with means μ~k~ and variances σ² shared across profiles; the limitation item c~i~ ∈ {1,…,5} has profile-specific probabilities π~kc~. The likelihood is Σ~k~ p~k~ Π~d~ N(x~id~ | μ~kd~, σ²~d~) π~k,c_i~."
+  },
+  {
+   "style": null,
+   "text": "Starts. Each random start chose k respondents at random as centres in the space of the seven standardised indicators, assigned all respondents to the nearest centre and computed initial parameters from this partition. Each of 1,000 starts was iterated 50 times; the 200 with the highest log-likelihood were iterated until the relative log-likelihood change was below 1e-8 (maximum 5,000 iterations; all runs converged)."
+  },
+  {
+   "style": null,
+   "text": "Multi-group models. For the similarity sequence, the configural model is the pair of separately estimated wave models after Hungarian alignment; constrained models were estimated by EM from the less constrained solution and, independently, from 200 random starts (40 final-stage runs), keeping the better solution. For k ≤ 5, every constrained model was reproduced by all 40 final-stage runs."
+  },
+  {
+   "style": null,
+   "text": "Three-step methods. The classification-error matrix D (probability of modal assignment s given true profile k) was computed from the posterior probabilities. BCH weights are the rows of D^−1^ corresponding to each respondent’s modal profile; weighted means were computed with influence-function standard errors clustered by country (respondents without an identified country formed their own clusters). The ML three-step multinomial logit maximises Σ~i~ log Σ~k~ P(k | z~i~) D~k,s_i~; cluster-robust standard errors are sandwich estimates from per-country score sums."
+  },
+  {
+   "style": null,
+   "text": "Convergence check. Script 10_tolerance_check.py estimates the six-profile registered specification from 20 random starts with the library default tolerance and with a strict tolerance; with the default, runs stopped after a median of seven iterations and 137–175 log-likelihood units below the solutions the same starts reached at convergence."
+  },
+  {
+   "style": null,
+   "text": "Code. The repository contains the full pipeline from the two public Excel files (00a_load_raw.py, 00b_harmonise.py, 00_data.py) to every reported number (scripts 01–10) and the document builders; its README gives the order of execution."
+  },
+  {
+   "style": "Heading1",
+   "text": "Figure S1"
+  },
+  {
+   "style": null,
+   "text": ""
+  },
+  {
+   "style": null,
+   "text": "**Figure S1.** Left: change in BIC relative to the one-profile model, by wave (primary model). Right: percentage of final-stage runs reaching a log-likelihood within 10 units of the best, for the primary model (Wave 1) and for the registered specification with profile-specific variances (pooled). At k = 7, 98% of the registered-specification solutions contained a degenerate profile."
+  },
+  {
+   "style": "Heading1",
+   "text": "References"
+  },
+  {
+   "style": null,
+   "text": "Morin, A. J. S., Meyer, J. P., Creusier, J., & Biétry, F. (2016). Multiple-group analysis of similarity in latent profile solutions. *Organizational Research Methods, 19*(2), 231–254. https://doi.org/10.1177/1094428115621148"
+  },
+  {
+   "style": null,
+   "text": "Willroth, E. C., & Atherton, O. E. (2024). Best laid plans: A guide to reporting preregistration deviations. *Advances in Methods and Practices in Psychological Science, 7*(1). https://doi.org/10.1177/25152459231213802"
+  }
+ ]
+}

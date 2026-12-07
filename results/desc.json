@@ -1,0 +1,579 @@
+{
+ "composition": {
+  "gender": {
+   "pct_w1": {
+    "Female": 54.1,
+    "Male": 44.6,
+    "Other/not stated": 1.3
+   },
+   "pct_w2": {
+    "Female": 59.6,
+    "Male": 39.4,
+    "Other/not stated": 1.0
+   },
+   "pct_all": {
+    "Female": 57.2,
+    "Male": 41.7,
+    "Other/not stated": 1.1
+   },
+   "V": 0.055923651204135234,
+   "n_valid": 27855
+  },
+  "level": {
+   "pct_w1": {
+    "Bachelor": 83.4,
+    "Doctoral": 4.3,
+    "Master": 12.3
+   },
+   "pct_w2": {
+    "Bachelor": 77.7,
+    "Doctoral": 3.1,
+    "Master": 19.2
+   },
+   "pct_all": {
+    "Bachelor": 80.2,
+    "Doctoral": 3.6,
+    "Master": 16.1
+   },
+   "V": 0.09512686658639095,
+   "n_valid": 27687
+  },
+  "field": {
+   "pct_w1": {
+    "Applied sciences": 36.2,
+    "Arts & humanities": 12.1,
+    "Natural & life sciences": 11.0,
+    "Social sciences": 40.7
+   },
+   "pct_w2": {
+    "Applied sciences": 36.0,
+    "Arts & humanities": 8.9,
+    "Natural & life sciences": 10.7,
+    "Social sciences": 44.4
+   },
+   "pct_all": {
+    "Applied sciences": 36.1,
+    "Arts & humanities": 10.3,
+    "Natural & life sciences": 10.8,
+    "Social sciences": 42.8
+   },
+   "V": 0.057503910488472865,
+   "n_valid": 27633
+  },
+  "mode": {
+   "pct_w1": {
+    "Blended": 45.5,
+    "Classroom": 45.9,
+    "Online": 8.6
+   },
+   "pct_w2": {
+    "Blended": 49.9,
+    "Classroom": 42.3,
+    "Online": 7.7
+   },
+   "pct_all": {
+    "Blended": 48.0,
+    "Classroom": 43.9,
+    "Online": 8.1
+   },
+   "V": 0.043981498831911915,
+   "n_valid": 27742
+  },
+  "region": {
+   "pct_w1": {
+    "Asia": 10.1,
+    "Europe": 42.2,
+    "Latin America & Caribbean": 24.9,
+    "MENA": 14.2,
+    "North America": 0.4,
+    "Oceania": 0.0,
+    "Sub-Saharan Africa": 8.3
+   },
+   "pct_w2": {
+    "Asia": 14.2,
+    "Europe": 43.6,
+    "Latin America & Caribbean": 15.3,
+    "MENA": 19.2,
+    "North America": 0.3,
+    "Oceania": 0.0,
+    "Sub-Saharan Africa": 7.4
+   },
+   "pct_all": {
+    "Asia": 12.4,
+    "Europe": 43.0,
+    "Latin America & Caribbean": 19.5,
+    "MENA": 17.0,
+    "North America": 0.3,
+    "Oceania": 0.0,
+    "Sub-Saharan Africa": 7.8
+   },
+   "V": 0.13787198843099155,
+   "n_valid": 27742
+  },
+  "age": {
+   "1": {
+    "mean": 22.916477272727274,
+    "sd": 6.162761511159734
+   },
+   "2": {
+    "mean": 23.01468419365181,
+    "sd": 6.050096732340041
+   },
+   "all": {
+    "mean": 22.971341572631204,
+    "sd": 6.100161892224315
+   }
+  },
+  "n": {
+   "1": 12320,
+   "2": 15595,
+   "all": 27915
+  },
+  "countries": {
+   "1": 94,
+   "2": 106,
+   "all": 124
+  }
+ },
+ "reliability": {
+  "use_intensity": {
+   "n_items": 13,
+   "alpha_w1": 0.8798859533919394,
+   "alpha_w2": 0.8828637456767503
+  },
+  "cap_perceived": {
+   "n_items": 10,
+   "alpha_w1": 0.853325212277632,
+   "alpha_w2": 0.8595730594437212
+  },
+  "trust_positive": {
+   "n_items": 5,
+   "alpha_w1": 0.8139579798414459,
+   "alpha_w2": 0.8049445478715225
+  },
+  "limitation_aware": {
+   "n_items": 1,
+   "alpha_w1": null,
+   "alpha_w2": null
+  },
+  "ethics_awareness": {
+   "n_items": 15,
+   "alpha_w1": 0.8700772022290629,
+   "alpha_w2": 0.868693321263614
+  },
+  "emo_positive": {
+   "n_items": 7,
+   "alpha_w1": 0.8587240458946448,
+   "alpha_w2": 0.8624434095953184
+  },
+  "emo_negative": {
+   "n_items": 7,
+   "alpha_w1": 0.8333040674428028,
+   "alpha_w2": 0.8359278310263462
+  },
+  "outcomes": {
+   "n_items": 19,
+   "alpha_w1": 0.9541660632350195,
+   "alpha_w2": 0.9514752470743013
+  },
+  "skills": {
+   "n_items": 19,
+   "alpha_w1": 0.9429633687159596,
+   "alpha_w2": 0.9445931174465412
+  }
+ },
+ "corr_pooled": {
+  "z_use_intensity": {
+   "z_use_intensity": 1.0,
+   "z_cap_perceived": 0.386,
+   "z_trust_positive": 0.408,
+   "z_limitation_aware": -0.106,
+   "z_ethics_awareness": -0.082,
+   "z_emo_positive": 0.445,
+   "z_emo_negative": 0.137,
+   "z_outcomes": 0.504,
+   "z_skills": 0.482
+  },
+  "z_cap_perceived": {
+   "z_use_intensity": 0.386,
+   "z_cap_perceived": 1.0,
+   "z_trust_positive": 0.562,
+   "z_limitation_aware": -0.15,
+   "z_ethics_awareness": -0.027,
+   "z_emo_positive": 0.406,
+   "z_emo_negative": -0.149,
+   "z_outcomes": 0.595,
+   "z_skills": 0.511
+  },
+  "z_trust_positive": {
+   "z_use_intensity": 0.408,
+   "z_cap_perceived": 0.562,
+   "z_trust_positive": 1.0,
+   "z_limitation_aware": -0.225,
+   "z_ethics_awareness": -0.097,
+   "z_emo_positive": 0.434,
+   "z_emo_negative": -0.107,
+   "z_outcomes": 0.631,
+   "z_skills": 0.529
+  },
+  "z_limitation_aware": {
+   "z_use_intensity": -0.106,
+   "z_cap_perceived": -0.15,
+   "z_trust_positive": -0.225,
+   "z_limitation_aware": 1.0,
+   "z_ethics_awareness": 0.52,
+   "z_emo_positive": -0.142,
+   "z_emo_negative": 0.156,
+   "z_outcomes": -0.161,
+   "z_skills": -0.173
+  },
+  "z_ethics_awareness": {
+   "z_use_intensity": -0.082,
+   "z_cap_perceived": -0.027,
+   "z_trust_positive": -0.097,
+   "z_limitation_aware": 0.52,
+   "z_ethics_awareness": 1.0,
+   "z_emo_positive": -0.054,
+   "z_emo_negative": 0.158,
+   "z_outcomes": -0.102,
+   "z_skills": -0.075
+  },
+  "z_emo_positive": {
+   "z_use_intensity": 0.445,
+   "z_cap_perceived": 0.406,
+   "z_trust_positive": 0.434,
+   "z_limitation_aware": -0.142,
+   "z_ethics_awareness": -0.054,
+   "z_emo_positive": 1.0,
+   "z_emo_negative": 0.15,
+   "z_outcomes": 0.53,
+   "z_skills": 0.51
+  },
+  "z_emo_negative": {
+   "z_use_intensity": 0.137,
+   "z_cap_perceived": -0.149,
+   "z_trust_positive": -0.107,
+   "z_limitation_aware": 0.156,
+   "z_ethics_awareness": 0.158,
+   "z_emo_positive": 0.15,
+   "z_emo_negative": 1.0,
+   "z_outcomes": -0.061,
+   "z_skills": -0.01
+  },
+  "z_outcomes": {
+   "z_use_intensity": 0.504,
+   "z_cap_perceived": 0.595,
+   "z_trust_positive": 0.631,
+   "z_limitation_aware": -0.161,
+   "z_ethics_awareness": -0.102,
+   "z_emo_positive": 0.53,
+   "z_emo_negative": -0.061,
+   "z_outcomes": 1.0,
+   "z_skills": 0.765
+  },
+  "z_skills": {
+   "z_use_intensity": 0.482,
+   "z_cap_perceived": 0.511,
+   "z_trust_positive": 0.529,
+   "z_limitation_aware": -0.173,
+   "z_ethics_awareness": -0.075,
+   "z_emo_positive": 0.51,
+   "z_emo_negative": -0.01,
+   "z_outcomes": 0.765,
+   "z_skills": 1.0
+  }
+ },
+ "corr_w1": {
+  "z_use_intensity": {
+   "z_use_intensity": 1.0,
+   "z_cap_perceived": 0.374,
+   "z_trust_positive": 0.396,
+   "z_limitation_aware": -0.106,
+   "z_ethics_awareness": -0.072,
+   "z_emo_positive": 0.437,
+   "z_emo_negative": 0.136,
+   "z_outcomes": 0.495,
+   "z_skills": 0.468
+  },
+  "z_cap_perceived": {
+   "z_use_intensity": 0.374,
+   "z_cap_perceived": 1.0,
+   "z_trust_positive": 0.54,
+   "z_limitation_aware": -0.154,
+   "z_ethics_awareness": -0.011,
+   "z_emo_positive": 0.406,
+   "z_emo_negative": -0.155,
+   "z_outcomes": 0.592,
+   "z_skills": 0.504
+  },
+  "z_trust_positive": {
+   "z_use_intensity": 0.396,
+   "z_cap_perceived": 0.54,
+   "z_trust_positive": 1.0,
+   "z_limitation_aware": -0.253,
+   "z_ethics_awareness": -0.084,
+   "z_emo_positive": 0.439,
+   "z_emo_negative": -0.104,
+   "z_outcomes": 0.621,
+   "z_skills": 0.518
+  },
+  "z_limitation_aware": {
+   "z_use_intensity": -0.106,
+   "z_cap_perceived": -0.154,
+   "z_trust_positive": -0.253,
+   "z_limitation_aware": 1.0,
+   "z_ethics_awareness": 0.488,
+   "z_emo_positive": -0.152,
+   "z_emo_negative": 0.139,
+   "z_outcomes": -0.174,
+   "z_skills": -0.159
+  },
+  "z_ethics_awareness": {
+   "z_use_intensity": -0.072,
+   "z_cap_perceived": -0.011,
+   "z_trust_positive": -0.084,
+   "z_limitation_aware": 0.488,
+   "z_ethics_awareness": 1.0,
+   "z_emo_positive": -0.063,
+   "z_emo_negative": 0.152,
+   "z_outcomes": -0.104,
+   "z_skills": -0.061
+  },
+  "z_emo_positive": {
+   "z_use_intensity": 0.437,
+   "z_cap_perceived": 0.406,
+   "z_trust_positive": 0.439,
+   "z_limitation_aware": -0.152,
+   "z_ethics_awareness": -0.063,
+   "z_emo_positive": 1.0,
+   "z_emo_negative": 0.15,
+   "z_outcomes": 0.537,
+   "z_skills": 0.524
+  },
+  "z_emo_negative": {
+   "z_use_intensity": 0.136,
+   "z_cap_perceived": -0.155,
+   "z_trust_positive": -0.104,
+   "z_limitation_aware": 0.139,
+   "z_ethics_awareness": 0.152,
+   "z_emo_positive": 0.15,
+   "z_emo_negative": 1.0,
+   "z_outcomes": -0.057,
+   "z_skills": -0.008
+  },
+  "z_outcomes": {
+   "z_use_intensity": 0.495,
+   "z_cap_perceived": 0.592,
+   "z_trust_positive": 0.621,
+   "z_limitation_aware": -0.174,
+   "z_ethics_awareness": -0.104,
+   "z_emo_positive": 0.537,
+   "z_emo_negative": -0.057,
+   "z_outcomes": 1.0,
+   "z_skills": 0.759
+  },
+  "z_skills": {
+   "z_use_intensity": 0.468,
+   "z_cap_perceived": 0.504,
+   "z_trust_positive": 0.518,
+   "z_limitation_aware": -0.159,
+   "z_ethics_awareness": -0.061,
+   "z_emo_positive": 0.524,
+   "z_emo_negative": -0.008,
+   "z_outcomes": 0.759,
+   "z_skills": 1.0
+  }
+ },
+ "corr_w2": {
+  "z_use_intensity": {
+   "z_use_intensity": 1.0,
+   "z_cap_perceived": 0.396,
+   "z_trust_positive": 0.417,
+   "z_limitation_aware": -0.106,
+   "z_ethics_awareness": -0.089,
+   "z_emo_positive": 0.45,
+   "z_emo_negative": 0.138,
+   "z_outcomes": 0.511,
+   "z_skills": 0.492
+  },
+  "z_cap_perceived": {
+   "z_use_intensity": 0.396,
+   "z_cap_perceived": 1.0,
+   "z_trust_positive": 0.58,
+   "z_limitation_aware": -0.147,
+   "z_ethics_awareness": -0.039,
+   "z_emo_positive": 0.406,
+   "z_emo_negative": -0.144,
+   "z_outcomes": 0.598,
+   "z_skills": 0.517
+  },
+  "z_trust_positive": {
+   "z_use_intensity": 0.417,
+   "z_cap_perceived": 0.58,
+   "z_trust_positive": 1.0,
+   "z_limitation_aware": -0.203,
+   "z_ethics_awareness": -0.107,
+   "z_emo_positive": 0.43,
+   "z_emo_negative": -0.109,
+   "z_outcomes": 0.638,
+   "z_skills": 0.539
+  },
+  "z_limitation_aware": {
+   "z_use_intensity": -0.106,
+   "z_cap_perceived": -0.147,
+   "z_trust_positive": -0.203,
+   "z_limitation_aware": 1.0,
+   "z_ethics_awareness": 0.544,
+   "z_emo_positive": -0.134,
+   "z_emo_negative": 0.17,
+   "z_outcomes": -0.15,
+   "z_skills": -0.184
+  },
+  "z_ethics_awareness": {
+   "z_use_intensity": -0.089,
+   "z_cap_perceived": -0.039,
+   "z_trust_positive": -0.107,
+   "z_limitation_aware": 0.544,
+   "z_ethics_awareness": 1.0,
+   "z_emo_positive": -0.047,
+   "z_emo_negative": 0.163,
+   "z_outcomes": -0.101,
+   "z_skills": -0.086
+  },
+  "z_emo_positive": {
+   "z_use_intensity": 0.45,
+   "z_cap_perceived": 0.406,
+   "z_trust_positive": 0.43,
+   "z_limitation_aware": -0.134,
+   "z_ethics_awareness": -0.047,
+   "z_emo_positive": 1.0,
+   "z_emo_negative": 0.15,
+   "z_outcomes": 0.525,
+   "z_skills": 0.5
+  },
+  "z_emo_negative": {
+   "z_use_intensity": 0.138,
+   "z_cap_perceived": -0.144,
+   "z_trust_positive": -0.109,
+   "z_limitation_aware": 0.17,
+   "z_ethics_awareness": 0.163,
+   "z_emo_positive": 0.15,
+   "z_emo_negative": 1.0,
+   "z_outcomes": -0.064,
+   "z_skills": -0.012
+  },
+  "z_outcomes": {
+   "z_use_intensity": 0.511,
+   "z_cap_perceived": 0.598,
+   "z_trust_positive": 0.638,
+   "z_limitation_aware": -0.15,
+   "z_ethics_awareness": -0.101,
+   "z_emo_positive": 0.525,
+   "z_emo_negative": -0.064,
+   "z_outcomes": 1.0,
+   "z_skills": 0.77
+  },
+  "z_skills": {
+   "z_use_intensity": 0.492,
+   "z_cap_perceived": 0.517,
+   "z_trust_positive": 0.539,
+   "z_limitation_aware": -0.184,
+   "z_ethics_awareness": -0.086,
+   "z_emo_positive": 0.5,
+   "z_emo_negative": -0.012,
+   "z_outcomes": 0.77,
+   "z_skills": 1.0
+  }
+ },
+ "mass_points": {
+  "use_intensity": {
+   "share_identical": 0.02403725595557944,
+   "modal_value": 3.0,
+   "share_at_modal": 0.03833064660576751,
+   "identical_by_value": {
+    "3": 0.008919935518538421,
+    "1": 0.007092960773777539,
+    "5": 0.0033315421816227835,
+    "4": 0.0024359663263478415,
+    "2": 0.0020060899158158697
+   }
+  },
+  "cap_perceived": {
+   "share_identical": 0.10571377395665413,
+   "modal_value": 4.0,
+   "share_at_modal": 0.0815332258642307,
+   "identical_by_value": {
+    "3": 0.04502955400322407,
+    "4": 0.04323840229267419,
+    "5": 0.013505283897546122,
+    "1": 0.0022568511552928535,
+    "2": 0.0014329213684399068
+   }
+  },
+  "trust_positive": {
+   "share_identical": 0.16564571019165322,
+   "modal_value": 3.0,
+   "share_at_modal": 0.14884470714669532,
+   "identical_by_value": {
+    "3": 0.08020777359842379,
+    "4": 0.05015224789539674,
+    "5": 0.019810137918681713,
+    "2": 0.00831094393695146,
+    "1": 0.006913845602722551
+   }
+  },
+  "ethics_awareness": {
+   "share_identical": 0.06283360200608992,
+   "modal_value": 3.0,
+   "share_at_modal": 0.08207057137739567,
+   "identical_by_value": {
+    "3": 0.043954862976894146,
+    "4": 0.009815511373813361,
+    "5": 0.0038688876947877487,
+    "1": 0.0031166039763567974,
+    "2": 0.001862797778971879
+   }
+  },
+  "emo_positive": {
+   "share_identical": 0.11757119828049435,
+   "modal_value": 3.0,
+   "share_at_modal": 0.10689593408561705,
+   "identical_by_value": {
+    "3": 0.05398531255597349,
+    "1": 0.024861185742432384,
+    "4": 0.01569048898441698,
+    "5": 0.012824646247537166,
+    "2": 0.010030449579079347
+   }
+  },
+  "emo_negative": {
+   "share_identical": 0.1397456564571019,
+   "modal_value": 2.0,
+   "share_at_modal": 0.07730610782733298,
+   "identical_by_value": {
+    "1": 0.07032061615618843,
+    "3": 0.04656994447429697,
+    "2": 0.01633530360021494,
+    "4": 0.003940533763209744,
+    "5": 0.0024359663263478415
+   }
+  }
+ },
+ "distal_items": {
+  "Q35a": {
+   "n": 27283,
+   "mean": 3.69933658322032,
+   "sd": 0.848822217349309
+  },
+  "Q35e": {
+   "n": 27258,
+   "mean": 3.617213295179397,
+   "sd": 0.9943894323155902
+  },
+  "Q12": {
+   "n": 27773,
+   "mean": 3.3276563568933857,
+   "sd": 1.029772959156526
+  }
+ }
+}

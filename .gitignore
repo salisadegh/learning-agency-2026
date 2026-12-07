@@ -1,0 +1,6 @@
+data/*.xlsx
+data/*.pkl
+output/*
+!output/.gitkeep
+submission/
+__pycache__/

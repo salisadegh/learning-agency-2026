@@ -1,28 +1,17 @@
 cff-version: 1.2.0
-title: "AI-Mediated Learning Agency in Higher Education: Reproduction Package"
-message: "If you use this code, please cite the associated manuscript."
+title: "ChatGPT Information Reliability and Student Concerns: Reproduction Package"
+message: "Please cite this software if you use the analysis code."
 type: software
 authors:
   - family-names: "Sadegh-Zadeh"
     given-names: "Seyed-Ali"
     affiliation: "University of Staffordshire"
-repository-code: "https://github.com/USERNAME/chatgpt-learning-agency-2026"
-url: "https://osf.io/XXXXX"
+version: "3.0.0"
+repository-code: "https://github.com/salisadegh/learning-agency-2026"
 license: MIT
-date-released: 2026-05-05
 keywords:
-  - latent profile analysis
-  - higher education
   - ChatGPT
-  - generative AI
-  - self-regulated learning
-  - person-centred analysis
-preferred-citation:
-  type: article
-  title: "AI-Mediated Learning Agency in Higher Education: Social-Psychological Profiles of Trust, Emotion, Ethics, and Self-Regulated Learning Across Two Global ChatGPT Surveys"
-  authors:
-    - family-names: "Sadegh-Zadeh"
-      given-names: "Seyed-Ali"
-  year: 2026
-  journal: "Social Psychology of Education"
-  status: "in review"
+  - higher education
+  - perceived reliability
+  - student concerns
+  - reproducible research
