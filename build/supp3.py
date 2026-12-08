@@ -10,7 +10,7 @@ import refs3, json, re
 from docx.shared import Cm, Pt
 OUTD = str(ROOT) + '/submission'; FIGD = str(ROOT) + '/figures'
 TXT = json.load(open(f'{RES}/lpa_text_v2.json')); MS = TXT['manuscript']; SP = TXT['supplement']
-OSF = 'https://osf.io/5t67n/'
+OSF = 'https://osf.io/yugr3/'
 ALLTEXT = []; D = None
 
 def Hd(t, lvl=1): heading(D, t, lvl)
@@ -451,6 +451,7 @@ extra = [['12', 'Latent profile analysis as the primary analysis of the study; h
           'disaggregated (Table S34); and the contrast between profiles on the limitation-awareness item is carried by three items whose content is close to the opposite of that item (Section 3.5 of the article). '
           'The item-level analyses were specified after both waves had been analysed (ANALYSIS_PLAN_V3_TRUST_CAUTION.md, 7 December 2026, with an addendum of the same date)']]
 oldtable('supplement', 0, 'S18', extra_rows=extra, size=7.5)
+P('*Note to Table S18.* The column “Planned (as recorded)” is based on the deposited Version 2 file and on the plan-entry text recorded at the time of the earlier analysis. The deposited file itself contains the seven indicators, entropy of at least .70, a smallest profile of at least 5%, 200 random starts for the focal model, the information criteria, the outcome analyses and the two corrections for multiple comparisons it allows (Bonferroni or Benjamini–Hochberg). It does not contain a numerical convergence tolerance, the rule of at least 50 of 200 starts within 10 log-likelihood units, numerical recoverability thresholds, bootstrap stability, Tukey tests, a fallback rule or a parsimony rule. We could not re-verify those entries against a time-stamped source, so the corresponding rows should be read as our operationalisation of the plan and not as quotations from it.')
 Hd('B2 Measures of the registered analysis', 2)
 P(oldp(31)); P(oldp(32)); P(oldp(33)); P(oldp(35)); P(oldp(51))
 oldtable('supplement', 1, 'S19', title='Registered indicators, held-out outcomes and agreement index: items and internal consistency (Wave 1 / Wave 2)', size=7.5)

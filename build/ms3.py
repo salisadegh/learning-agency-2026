@@ -19,7 +19,7 @@ AFFIL = ['^1^Department of Foreign Languages, Shahab Danesh University, Qom, Ira
          '^4^Department of Civil Engineering, Shahab Danesh University, Qom, Iran']
 CORR = '***Correspondence:** Xin Zhao (Skye), skye.zhao@manchester.ac.uk'
 KEYWORDS = 'generative artificial intelligence, ChatGPT, higher education, trust in AI, perceived reliability, AI literacy, institutional policy, cross-national survey'
-OSF = 'https://osf.io/5t67n/'; OSFP = 'https://osf.io/yugr3/'; GITHUB = 'https://github.com/salisadegh/learning-agency-2026'
+OSF = 'https://osf.io/yugr3/'; OSFP = 'https://osf.io/yugr3/'; GITHUB = 'https://github.com/salisadegh/learning-agency-2026'
 N_TABLES, N_FIGURES = 6, 3
 
 # ------------------------------------------------------------------ shorthand values
@@ -94,21 +94,20 @@ ABSTRACT = (
  "Large language models produce fluent text that is sometimes wrong, so students who rely on them need to keep the possibility of error in view. Surveys usually report "
  "students’ ratings of generative artificial intelligence and their concerns about it as separate percentages; how the two combine within the same students is less "
  f"well known. We analysed two open international surveys of university students who used ChatGPT (2023–2024, n = {comma(R['n']['w1'])}; 2024–2025, n = "
- f"{comma(R['n']['w2'])}; 123 countries; convenience samples). The analyses were not pre-registered and were specified after the data had been examined; the pre-registered "
- "latent profile analysis did not meet its criteria and is reported in the Supplementary Material. About a quarter of users "
+ f"{comma(R['n']['w2'])}; 123 countries; convenience samples). The analyses reported here were not prespecified and were specified after the data had been examined; the latent profile "
+ "analysis in our OSF plan did not meet its criteria and is reported in the Supplementary Material. About a quarter of users "
  f"({n1(GR['1']['trusting']['pct'])}% and {n1(GR['2']['trusting']['pct'])}%) agreed both that ChatGPT can provide reliable information and that they were satisfied with the "
  f"accuracy of its information. Of these students, {n1(ag['1'])}% and {n1(ag['2'])}% shared the concern that ChatGPT “might mislead with inaccurate information” and "
  f"{n1(rj['1'])}% and {n1(rj['2'])}% rejected it; among students who disagreed with at least one of the two statements, {n1(LR['1']['agree']['pct'])}% and "
  f"{n1(LR['2']['agree']['pct'])}% shared it. The association was moderate (polychoric correlation {p0(POLY['1']['Q19e']['rho'])} and "
  f"{p0(POLY['2']['Q19e']['rho'])}) and was negative in all {CO2['n']} countries with sufficient data, but its size varied between countries and questionnaire languages. "
- f"Students with high reliability ratings also rejected nine other concerns about ChatGPT, such as cheating and privacy, more often than other students (by "
- f"{n0(100 * SUM['1']['reject_other9']['diff'])} and {n0(100 * SUM['2']['reject_other9']['diff'])} percentage points on average); for the concern about misleading information "
+ f"Students with high reliability ratings also rejected eight of the other nine concerns about ChatGPT more often than other students (by "
+ f"{n0(100 * SUM['1']['reject_other9']['diff'])} and {n0(100 * SUM['2']['reject_other9']['diff'])} percentage points on average across the nine); for the concern about misleading information "
  f"the difference was about three times as large ({n0(100 * FOC['1']['reject']['diff'])} and {n0(100 * FOC['2']['reject']['diff'])} points). More intensive users were slightly "
  f"less concerned overall, but intensity of use was unrelated to the concern once reliability ratings were held constant. Among students with high reliability ratings, those "
  f"who reported that their institution had a policy on ChatGPT shared the concern more often (odds ratios {ca['w1']['policy_yes']['OR']:.2f} and "
- f"{ca['w2']['policy_yes']['OR']:.2f}) and, to a lesser extent, other concerns too. The results describe stated judgements, not verification behaviour, and "
- "associations, not effects. In these samples, favourable ratings of the reliability of ChatGPT’s information were more often accompanied by rejection than by acceptance of "
- "the idea that it might mislead.")
+ f"{ca['w2']['policy_yes']['OR']:.2f}) and, to a lesser extent, other concerns too. The results describe stated judgements and associations, not behaviour or effects. They argue for reporting ratings of generative AI and concerns about it jointly, and for "
+ "studies that observe verification behaviour.")
 
 # =================================================================== 1 INTRODUCTION
 H('1 Introduction')
@@ -147,8 +146,8 @@ P("The present study uses two openly available international surveys of universi
   "information and the concern that it might mislead with inaccurate information distributed, separately and jointly? RQ2: Is a lower level of this concern among students "
   "with high reliability ratings specific to it, or part of a generally lower level of concern about ChatGPT, and does it depend on response styles and on how the groups are "
   "defined? RQ3: How is the concern related to the amount and kind of ChatGPT use and to student characteristics, including what students report about institutional "
-  "policy? RQ4: How consistent are the answers across the two surveys, the language versions of the questionnaire and countries? The study was pre-registered as a latent "
-  "profile analysis. That analysis did not meet its registered criteria and is reported as a secondary analysis; the research questions above were formulated after the "
+  "policy? RQ4: How consistent are the answers across the two surveys, the language versions of the questionnaire and countries? Our OSF plan specified a latent "
+  "profile analysis. That analysis did not meet its criteria and is reported as a secondary analysis; the research questions above were formulated after the "
   "data had been examined, and the analyses that address them are exploratory (Section 2.4).")
 
 # =================================================================== 2 METHODS
@@ -163,7 +162,7 @@ P("We analysed two openly available datasets from the Global ChatGPT Student Sur
   "approval and consent (Ravšelj et al., 2025a); the present secondary analysis of anonymised open data involved no contact with participants.")
 P(f"After excluding records with implausible age (under 18 or over 99 years), 45,569 respondents remained, of whom 35,477 had used ChatGPT. The items analysed here were presented "
   f"to users only. The analytic sample is the one defined in the pre-registration: users with more than 30% missing responses on the construct items were excluded (n = 6,333), "
-  f"and analyses used the {comma(R['n']['all'])} users with complete data on the seven registered indicators (first survey, hereafter Wave 1, n = {comma(R['n']['w1'])}; second "
+  f"and analyses used the {comma(R['n']['all'])} users with complete data on the seven indicators of the primary specification (the 27,807 given in the plan is the number with complete data on the nine indicators of the original specification, which add the two outcome composites; first survey, hereafter Wave 1, n = {comma(R['n']['w1'])}; second "
   f"survey, Wave 2, n = {comma(R['n']['w2'])}). They studied in 123 identified countries (93 in Wave 1, 105 in Wave 2); 173 respondents gave no identifiable country. Mean age was "
   f"23.0 years (SD = 6.1); 54% of Wave 1 and 60% of Wave 2 respondents were women, and most were Bachelor students (Table 1). The English version of the questionnaire was answered by "
   f"{n0(LS['English'])}% of the sample, the Spanish by {n0(LS['Spanish'])}%, the Arabic by {n0(LS['Arabic'])}%, the Italian by {n0(LS['Italian'])}% and the Turkish by "
@@ -252,9 +251,9 @@ P(f"*Surveys, language versions and countries (RQ4).* Differences between waves 
   f"{R['n_model']['countries_w']['1']} countries in Wave 1 and {comma(R['n_model']['w2'])} in {R['n_model']['countries_w']['2']} countries in Wave 2). Analyses were run in "
   "Python with NumPy, SciPy, statsmodels and scikit-learn (Seabold and Perktold, 2010; Pedregosa et al., 2011; Harris et al., 2020; Virtanen et al., 2020); the mixed "
   "models were implemented by the authors and checked against statsmodels and simulated data.")
-H('2.4 Pre-registration, earlier versions and status of the analyses', 2)
-P(f"The study was pre-registered on the Open Science Framework ({OSF}) as a latent profile analysis of seven indicators: use intensity, perceived capability, trust and "
-  "satisfaction, the concern item (registered as limitation awareness), ethical-regulatory awareness, and positive and negative emotion. Two earlier versions of the "
+H('2.4 OSF analysis plan, earlier versions and status of the analyses', 2)
+P(f"The analysis plan, a latent profile analysis of seven indicators, was deposited on the Open Science Framework ({OSF}) on 5 May 2026. It was not submitted as a time-stamped registration, so we call it a prespecified plan and not a pre-registration, and we report all departures from it. The indicators were: use intensity, perceived capability, trust and "
+  "satisfaction, the concern item (specified as limitation awareness), ethical-regulatory awareness, and positive and negative emotion. Two earlier versions of the "
   "analysis treated the latent profile analysis as the primary analysis; both are documented in the public repository. The first used a convergence tolerance much more lenient than "
   "the registered value, which invalidated its estimates. In the second, the registered specification was estimated correctly and met the registered selection criteria at "
   "no number of profiles; a revised model yielded three profiles that were similar in the two waves but required a choice of the number of profiles made with knowledge of "
@@ -566,22 +565,24 @@ P("For research, the results argue for reporting how ratings of generative AI an
   "an educational response to generative AI (Bearman et al., 2024). That half of the students did not know whether their institution had a policy on ChatGPT is a finding "
   "institutions can act on irrespective of its relation to students’ concerns.")
 H('4.8 Conclusion', 2)
-P("In two international convenience samples of university students who used ChatGPT, those who rated its information as reliable and accurate more often rejected than "
-  "shared the concern that it might mislead with inaccurate information. The association was moderate, partly an expression of a generally lower level of concern and of "
-  "response style, consistent in direction and variable in size across countries, and not accompanied by any tendency for more experienced users to be more concerned. "
-  "The findings describe what students say, not what they do. They identify a combination of judgements, confidence in the reliability of generative AI without "
-  "acknowledgement of its capacity to mislead, that is common enough to deserve direct study with measures of behaviour.")
+P("In two international convenience samples of university students who used ChatGPT, those who rated its information as reliable and accurate more often rejected "
+  f"({n0(rj['1'])}% and {n0(rj['2'])}%) than shared ({n0(ag['1'])}% and {n0(ag['2'])}%) the concern that it might mislead with inaccurate information. The association was moderate, "
+  "partly an expression of a generally lower level of concern and of response style, negative in every country with sufficient data but variable in size, and not accompanied "
+  "by greater concern among more intensive users. Students who reported an institutional policy were more concerned, though not only about accuracy. The findings describe what "
+  "students say, not what they do, and not whether their ratings are justified. About a quarter of the students who used ChatGPT rated its information as reliable, and among them "
+  "more rejected than shared the concern that it might mislead. Whether those ratings are justified, and whether these students check what they are told, can be answered only by "
+  "studies that observe verification behaviour.")
 
 # =================================================================== end matter
 END = [
  ('Data availability statement', f"The datasets analysed for this study are openly available on Mendeley Data: Wave 1, https://doi.org/10.17632/ymg9nsn6kn.2; Wave 2, "
-  f"https://doi.org/10.17632/nv2343nwsb.2. The pre-registration is available at {OSF} (project {OSFP}). The analysis code, the dated analysis plans, the earlier versions "
+  f"https://doi.org/10.17632/nv2343nwsb.2. The OSF analysis plan is available at {OSF}. The analysis code, the dated analysis plans, the earlier versions "
   f"of the analysis and all result files are available at {GITHUB}."),
  ('Ethics statement', "Ethical approval was not required for the present study in accordance with the local legislation and institutional requirements, because it is a "
   "secondary analysis of openly available, fully anonymised survey data; no new data were collected and no participants were contacted. The original surveys obtained ethical "
   "approval and informed consent from all participants, as described by Ravšelj et al. (2025a)."),
- ('Author contributions', "TM: [CRediT roles to be confirmed]. S-AS-Z: Conceptualization, Methodology, Software, Formal analysis, Data curation, Visualization, Writing – "
-  "original draft, Writing – review & editing. XZ: [CRediT roles to be confirmed]. SAS: [CRediT roles to be confirmed]. MSZ: [CRediT roles to be confirmed]. All authors "
+ ('Author contributions', "TM: Conceptualization, Investigation, Writing – review & editing. S-AS-Z: Conceptualization, Methodology, Software, Formal analysis, Data curation, Visualization, Writing – "
+  "original draft, Writing – review & editing. XZ: Conceptualization, Supervision, Validation, Project administration, Writing – review & editing. SAS: Data curation, Validation, Writing – review & editing. MSZ: Data curation, Validation, Writing – review & editing. All authors "
   "read and approved the submitted version."),
  ('Funding', "The author(s) declare that no financial support was received for the research and/or publication of this article."),
  ('Acknowledgments', "We thank the teams behind the Global ChatGPT Student Survey for making both datasets openly available, and the students who took part."),

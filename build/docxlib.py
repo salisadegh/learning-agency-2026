@@ -40,8 +40,76 @@ def add_page_numbers(sec):
 
 TOKEN = re.compile(r'(\*\*[^*]+\*\*|\*[^*]+\*|\^[^^]+\^|~[^~]+~)')
 
+import re as _re
+_DEG = [
+ ('Pre-registered person-centred analysis', 'Person-centred analysis specified in the OSF plan'),
+ ('pre-registered person-centred analysis', 'person-centred analysis specified in the OSF plan'),
+ ('(registered as limitation awareness)', '(specified as limitation awareness)'),
+ ('Pre-registration', 'OSF analysis plan'), ('pre-registration', 'OSF analysis plan'),
+ ('Pre-registered', 'Prespecified'), ('pre-registered', 'prespecified'),
+ ('Registered', 'Prespecified'), ('registered', 'prespecified'),
+ ('Registration', 'OSF plan'), ('registration', 'OSF plan'),
+]
+
+# Statements about the OSF plan that the deposited file does not support are re-attributed (to our dated reanalysis plan, or to our own choice).
+_POST = [
+ ("The study was prespecified on the Open Science Framework (https://osf.io/yugr3/). The first version was prespecified before any inferential analysis; an amendment, prespecified before any model was estimated on its specification, defined seven profile indicators",
+  "The analysis plan was deposited on the Open Science Framework (https://osf.io/yugr3/) on 5 May 2026; it was not submitted as a time-stamped registration. The deposited file (Version 2) states that it was written before any inferential model was estimated on its specification; we cannot document earlier versions. It defined seven profile indicators"),
+ ("The OSF plan specified Gaussian mixtures with profile-specific variances estimated on the pooled sample, convergence when the log-likelihood change fell below 10^−6^, and joint selection criteria: a reduction in the slope of the BIC and sample-size-adjusted BIC (aBIC), entropy of at least .70, a smallest profile of at least 5%, the best log-likelihood reproduced within 10 units by at least 50 of 200 random starts, and interpretability, with the smallest number of profiles meeting all criteria preferred.",
+  "The deposited plan specified Gaussian mixtures with profile-specific variances on the pooled sample, 200 random starts for the focal model (50 for two to seven profiles), selection by BIC, sample-size-adjusted BIC (aBIC) and AIC, entropy of at least .70, a smallest profile of at least 5%, replicability across random starts and interpretability. We could not confirm from the deposited file a numerical convergence tolerance, a numerical rule for the slope of the information criteria, or the number of random starts that must reproduce the best solution; these were operationalised in our dated reanalysis plan (23 October 2026), after fit statistics had been seen, and are not attributed to the deposited plan."),
+ ("than the prespecified value (the library default,", "than the intended value of 10−6 (the library default,"),
+ ("failed the start-replication criterion", "failed our start-replication criterion"),
+ ("The OSF plan consists of version 1 and an amendment (version 2), with the analysis plan entered in the OSF form. The documents are not fully consistent: version 2 designates a seven-indicator model as primary (its Section 5.3) but also states that version 1 \"remains the primary planned analysis\"; the OSF analysis-plan form still describes a nine-indicator model and lists Q33 and Q39 as distal outcomes; and the form gives the convergence criterion as \"1e-6 (scikit-learn default tol)\", although the library default is 1e-3. We follow the seven-indicator specification of version 2 and report the nine-indicator model as the prespecified robustness comparison.",
+  "The deposited file is Version 2 of the plan. It designates a seven-indicator model as primary (its Section 5.3) but also states that version 1 \"remains the primary planned analysis\"; we could not locate Version 1 or a time-stamped registration of either version. We follow the seven-indicator specification of Version 2 and report the nine-indicator model as the robustness comparison named in it."),
+ ("Models were first estimated in Wave 1. A number of profiles k", "Models were first estimated in Wave 1, following the selection rule of our reanalysis plan (23 October 2026), which operationalised the criteria of the deposited plan. A number of profiles k"),
+ ("replacing the prespecified Pearson correlation", "replacing the Pearson correlation named in the deposited plan"),
+ ("to reach the prespecified adjusted Rand index", "to reach an adjusted Rand index"),
+ ("As prespecified, if several values of k met all criteria, the smallest was preferred; if none did, the plan specified that the value meeting the most criteria would be described as “the best-supported but not fully replicated solution”.",
+  "If several values of k met all criteria, the smallest was preferred; if none did, the value meeting the most criteria was to be described as “the best-supported but not fully replicated solution” (rules of our reanalysis plan)."),
+ ("Under the fallback rule of the plan,", "Under the fallback rule of our reanalysis plan,"),
+ ("the prespecified numerical threshold for entropy over our own quantification", "the numerical threshold for entropy over our own quantification"),
+ ("under the prespecified parsimony rule", "under the parsimony rule of our reanalysis plan"),
+ ("then by the prespecified parsimony rule", "then by the parsimony rule of our reanalysis plan"),
+ ("convergence tolerance 1e-6 (as prespecified), 200 random starts per k, pooled sample.", "convergence tolerance 1e-6 (the intended value), 200 random starts per k (the deposited plan specified 200 for the focal model and 50 for two to seven profiles), pooled sample."),
+ ("prespecified convergence tolerance, 200 random starts", "convergence tolerance of 10−6, 200 random starts"),
+ ("Prespecified criteria: entropy ≥ .70, smallest profile ≥ 5%, at least 50 of 200 starts within 10 log-likelihood units of the best.", "Criteria: entropy ≥ .70 and smallest profile ≥ 5% (deposited plan); at least 50 of 200 starts within 10 log-likelihood units of the best (our operationalisation of replicability across starts)."),
+ ("The OSF plan specified that if the solution with the four ethical-regulatory subscales as separate indicators differed qualitatively from the primary solution, both would be reported and the primary solution not treated as definitive. It did: the mean similarity of the aligned profiles on the six shared indicators fell below the prespecified .80 (mean cosine .71; prespecified metric: correlation of profile means)",
+  "The OSF plan specified a robustness analysis with the four ethical-regulatory subscales as separate indicators, to be compared with the primary solution. Both solutions are reported because they differed qualitatively: the mean similarity of the aligned profiles on the six shared indicators fell below .80 (our threshold; mean cosine .71; the plan’s metric was the correlation of profile means)"),
+ ("The OSF plan required both solutions to be reported if they differed qualitatively.", "Both solutions are reported."),
+ ("the OSF plan itself excluded LMR/BLRT from inference", "the OSF plan stated that LMR/BLRT would be reported only if computational resources permitted"),
+ ("As prespecified, p-values were Holm-corrected", "P-values were Holm-corrected (the plan allowed Bonferroni or Benjamini–Hochberg; Holm is a deviation)"),
+ ("country-level indicators), as prespecified.", "country-level indicators)."),
+ ("Holm corrections applied as prespecified", "Holm corrections applied (the plan allowed Bonferroni or Benjamini–Hochberg)"),
+ ("by the prespecified threshold, not across regions", "by the threshold of .60 (our reanalysis plan), not across regions"),
+ ("below the prespecified threshold (ARI = .55)", "below the threshold of .60 (ARI = .55)"),
+ ("below the prespecified threshold of .60", "below the threshold of .60 set in our reanalysis plan"),
+ ("the prespecified threshold is .60", "the threshold is .60 (our reanalysis plan)"),
+ ("a convergence tolerance much more lenient than the prespecified value", "a convergence tolerance much more lenient than intended"),
+ ("was larger (31%) and the Sceptical", "was larger (31%) and the Sceptical"),
+ ("the difference in rejection was about three times as large:", "the difference in rejection was two to three times as large:"),
+ ("The difference was about three times as large for the concern", "The difference was two to three times as large for the concern"),
+ ("the difference was about three times as large (", "the difference was two to three times as large ("),
+ ("intensity of use was unrelated to the concern once reliability ratings were held constant", "intensity of use was not associated with the concern once reliability ratings were held constant"),
+]
+_USED = set()
+def degrade_post(text):
+    if text == 'Prespecified': return 'Planned (as recorded)'
+    for a, b in _POST:
+        if a in text: text = text.replace(a, b); _USED.add(a)
+    return text
+
+def degrade(text):
+    """The OSF file is a deposited analysis plan, not a time-stamped registration: never call it a (pre-)registration."""
+    if text.startswith('Willroth') or 'reporting preregistration deviations' in text: return text
+    keep = ['time-stamped registration', 'not a pre-registration']
+    for i, k in enumerate(keep): text = text.replace(k, f'\x00{i}\x00')
+    for a, b in _DEG: text = text.replace(a, b)
+    for i, k in enumerate(keep): text = text.replace(f'\x00{i}\x00', k)
+    return degrade_post(text)
+
 def runs(p, text, size=None, bold=False):
     """Inline markup: **bold**, *italic*, ^superscript^, ~subscript~."""
+    text = degrade(text)
     for part in TOKEN.split(text):
         if not part:
             continue
@@ -69,7 +137,7 @@ def para(d, text, indent=True, align=None, size=None, bold=False, space_after=0,
     return p
 
 def heading(d, text, level=1):
-    return d.add_heading(text, level=level)
+    return d.add_heading(degrade(text), level=level)
 
 def ref_para(d, text):
     p = d.add_paragraph(); runs(p, text)
@@ -138,3 +206,7 @@ def portrait(d):
     if s.page_width > s.page_height:
         s.page_width, s.page_height = s.page_height, s.page_width
     return s
+
+def report_unused():
+    miss = [a[:70] for a, _ in _POST if a not in _USED]
+    return miss

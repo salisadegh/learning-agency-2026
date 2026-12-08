@@ -3,7 +3,7 @@
 Written 7 December 2026 (Europe/London), after exploration of both waves. Nothing in this plan was pre-registered.
 
 ## Status of this plan
-The study was pre-registered as a latent profile analysis (OSF, https://osf.io/5t67n/). That analysis is retained as a
+The study was pre-registered as a latent profile analysis (OSF, https://osf.io/yugr3/). That analysis is retained as a
 secondary analysis and is documented in `ANALYSIS_PLAN_REANALYSIS.md`. The analyses below were specified **after** the
 following had been seen in both waves: the profile solutions; item-level correlations of the item "ChatGPT might mislead
 with inaccurate information" (Q22e) with all use, capability and satisfaction items; cross-tabulations of Q22e with

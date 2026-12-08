@@ -2,14 +2,14 @@
 
 Code, analysis plans and result files for the manuscript *University students who rate ChatGPT's information as reliable
 more often reject than share the concern that it might mislead: evidence from two international surveys*. The study is
-a secondary analysis of two openly available datasets of the Global ChatGPT Student Survey and was pre-registered on the
-Open Science Framework (https://osf.io/5t67n/) as a latent profile analysis.
+a secondary analysis of two openly available datasets of the Global ChatGPT Student Survey and was described in a prespecified analysis plan deposited on the
+Open Science Framework (https://osf.io/yugr3/) as a latent profile analysis.
 
 ## Status of the analyses
 | Analysis | Status | Plan | Scripts |
 |---|---|---|---|
 | Joint distribution of reliability ratings and the concern about misleading information; ten concerns; multilevel models; use; reported policy; language versions and countries (the analysis of the article) | **Not pre-registered; exploratory**; specified after both waves had been analysed, partly after the first results had been examined | `ANALYSIS_PLAN_V3_TRUST_CAUTION.md` (7 December 2026, with addendum) | `12_trust_caution.py`, `12b_additional.py`, `13_figures_tc.py`, `mlm.py` |
-| Latent profile analysis (secondary analysis; Supplementary Material 2) | Pre-registered; estimated with documented deviations | `ANALYSIS_PLAN_REANALYSIS.md` (23 October 2026) | `01`–`10` |
+| Latent profile analysis (secondary analysis; Supplementary Material 2) | Prespecified but not formally registered; estimated with documented deviations | `ANALYSIS_PLAN_REANALYSIS.md` (23 October 2026) | `01`–`10` |
 
 Version history. Versions before 2.0 used a convergence tolerance (scikit-learn default, 1e-3 on the mean per-case
 log-likelihood) that stopped the EM algorithm before convergence; their latent profile estimates should not be used.

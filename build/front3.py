@@ -8,15 +8,14 @@ HR = ms3.HR; ca = ms3.ca
 body_words = sum(len(re.sub(r'[*^~]', '', t).split()) for k, t in ms3.BODY if k == 'p')
 
 # ------------------------------------------------------------------ contribution to the field (max 200 words)
-CTF = ("Universities want students to use generative artificial intelligence with the possibility of error in view, because tools such as ChatGPT produce fluent text that is sometimes "
-       "wrong. Surveys usually report how many students rate these tools favourably and how many are concerned about them as separate figures. This study examines how the two "
-       f"judgements are combined within the same students, in two international surveys of more than 27,000 student users of ChatGPT in 123 countries. Among students who rated "
+CTF = ("Students are expected to use generative artificial intelligence with the possibility of error in view, because tools such as ChatGPT produce fluent text that is sometimes "
+       "wrong. Surveys report how many students rate these tools favourably and how many are concerned about them as separate figures, so it is not known how the two judgements "
+       "combine within the same students. In two international surveys of more than 27,000 student users of ChatGPT in 123 countries, we show that among students who rated "
        f"ChatGPT’s information as reliable and accurate, about {HR['1']['agree']['pct']:.0f}% shared the concern that it might mislead with inaccurate information and about "
-       f"{HR['1']['disagree']['pct']:.0f}% rejected it. The study shows that this pattern reflects partly a generally lower level of concern and partly something specific to accuracy; "
-       "that its strength depends on response style, language and country; that more experienced users were not more concerned; and that students who reported an institutional "
-       "policy were more concerned, although not only about accuracy. It also documents how a pre-registered profile analysis failed, and how composite scores that contain "
-       "near-opposite items can produce associations that mainly restate item content. The contribution is a transparent, qualified description of a combination of "
-       "judgements that AI literacy guidance needs to consider.")
+       f"{HR['1']['disagree']['pct']:.0f}% rejected it. We qualify this finding: it partly reflects a generally lower level of concern, varies with response style, language and "
+       "country, is unrelated to intensity of use once reliability ratings are held constant, and is accompanied by more concern among students who report an institutional policy, though not only about accuracy. We also show how "
+       "composite scores that contain near-opposite items yield associations that mainly restate item content. The contribution is a transparent, qualified description of a "
+       "combination of judgements that AI literacy guidance and studies of verification behaviour need to address.")
 assert len(CTF.split()) <= 200, len(CTF.split())
 D = new_doc(double=False)
 para(D, '**Contribution to the field statement** (for the submission form; maximum 200 words)', indent=False, space_after=8)
@@ -39,7 +38,7 @@ letter = [
  f"this result together with the analyses that qualify it: the association is moderate; it is partly an expression of a generally lower level of concern and of response style; "
  f"its direction is the same in all {CO2['n']} countries with sufficient data but its size varies between countries and language versions; more intensive users were not more "
  f"concerned; and the association with a reported institutional policy is largely one with students’ own knowledge of a policy and is only partly specific to accuracy.",
- "We would like to be explicit about the status of the analyses. The study was pre-registered as a latent profile analysis. When the registered specification was estimated "
+ "We would like to be explicit about the status of the analyses. The study followed an analysis plan, a latent profile analysis, that we deposited on the Open Science Framework on 5 May 2026; it was not submitted as a time-stamped registration. When the registered specification was estimated "
  "correctly, it met its own selection criteria at no number of profiles, and the revised typology proved sensitive to specification. An earlier manuscript from this project, "
  "built on the profile analysis, was rejected by another journal after review. That review and our own re-examination of the items led to the present, different analysis, which "
  "works directly with the items concerned, was specified after the data had been examined and is labelled as exploratory throughout. The analyses added after the first results had been "
@@ -85,7 +84,7 @@ bl(["Manuscript.docx: title page, abstract, main text, statements, references, s
     "learning-agency-2026-v3.zip: code, plans and result files for the public repository.",
     "OSF_update_note_v3.txt: text to add to the OSF registration."])
 sec('3. Before you submit')
-bl(["**Author contributions.** The statement in the manuscript contains placeholders for four authors. Replace them with the CRediT roles each author actually performed. Every author must "
+bl(["**Author contributions.** The CRediT roles for Tahereh Movahhedi, Xin Zhao, S. Amin Salamatian and Mohammad Sajjad Zareian are proposed entries based on the work as it was divided; each author must confirm or correct their own roles. Every author must "
     "meet the authorship criteria, approve the submitted version and have a Frontiers (Loop) account.",
     "**Corresponding author.** The manuscript and the cover letter name Xin Zhao (Skye) with skye.zhao@manchester.ac.uk (from your records). Check the address with her; it must be the one in her Frontiers (Loop) account.",
     "**Names and affiliations.** “Xin Zhao (Skye)” is printed as you supplied it; use the form under which she publishes. The Manchester affiliation was shortened by removing the building and "
